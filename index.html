@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodFlow Navbar</title>
+    <link rel="stylesheet" href="/css/navbar.css" />
+
+
+    <!-- root css -->
+    <link rel="stylesheet"
+    href="/css/root.css"/>
+
+
+    
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <span class="material-symbols-outlined icon">grid_view</span>
+        <h2 class="logo">FoodFlow</h2>
+      </div>
+
+      <!-- HAMBURGER -->
+      <div class="hamburger" onclick="toggleMenu()" id="hamburgerBtn">
+        <span class="material-symbols-outlined">menu</span>
+      </div>
+
+      <div class="nav-right" id="navMenu">
+        <nav class="menu">
+          <a href="#"
+            ><span class="material-symbols-outlined">home</span> Home</a
+          >
+          <a href="#"
+            ><span class="material-symbols-outlined">receipt_long</span>
+            Orders</a
+          >
+          <a href="#"
+            ><span class="material-symbols-outlined"> person_play </span>
+            Profile</a
+          >
+        </nav>
+
+        <div class="buttons">
+          <button class="btn-primary">Sign Up</button>
+          <button class="btn-secondary">Login</button>
+        </div>
+      </div>
+    </header>
+
+    <script>
+      function toggleMenu() {
+        const navMenu = document.getElementById("navMenu");
+        const ham = document.getElementById("hamburgerBtn");
+
+        ham.classList.toggle("active");
+        navMenu.classList.toggle("active");
+
+        // Change icon
+        const icon = ham.querySelector(".material-symbols-outlined");
+        icon.textContent = ham.classList.contains("active") ? "close" : "menu";
+      }
+    </script>
+  </body>
+</html>

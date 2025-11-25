@@ -1,0 +1,170 @@
+/* NAVBAR CONTAINER */
+.navbar {
+    position: fixed;
+    top: 20px;
+    z-index: 999;
+    width: 90%;
+    max-width: 960px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(26,26,29,0.5);
+    padding: 12px 22px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255, 0.1);
+    backdrop-filter: blur(12px);
+}
+
+/* LEFT LOGO */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    color: #F1F1F1;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ICON */
+.icon {
+    font-size: 26px;
+    color: #ff5e1f;
+}
+
+/* HAMBURGER (MOBILE) */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #F1F1F1;
+}
+
+/* RIGHT SECTION */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    overflow: visible;
+}
+
+/* LINKS */
+.menu {
+    display: flex;
+    gap: 28px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #9A9A9A;
+    transition: .2s;
+}
+
+.menu a:hover {
+    color: #F1F1F1;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-primary {
+    background: #ff5e1f;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 15px rgba(255,95,31,0.5);
+}
+
+.btn-secondary {
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-secondary:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+/* HAMBURGER ANIMATION */
+.hamburger .material-symbols-outlined {
+    font-size: 30px;
+    transition: transform 0.3s ease, opacity 0.2s ease;
+}
+
+/* MENU OPEN → X */
+.hamburger.active .material-symbols-outlined {
+    transform: rotate(180deg);
+}
+
+/* DROPDOWN ANIMATION */
+.nav-right {
+    transition: max-height 0.4s ease, opacity 0.3s ease, transform 0.25s ease;
+}
+
+/* ——————————————
+   RESPONSIVE DESIGN
+—————————————— */
+
+@media (max-width: 800px) {
+
+    .hamburger {
+        display: flex;
+        flex: 1;
+        justify-content: flex-end;
+    }
+
+    .nav-right {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: rgba(26,26,29,0.98);
+        width: 100%;
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        border-radius: 14px;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        z-index: 50;
+    }
+
+    .nav-right.active {
+        max-height: 300px;
+        opacity: 1;
+        padding: 18px;
+        gap: 18px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}
