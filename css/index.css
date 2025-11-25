@@ -1,0 +1,157 @@
+/* ------------------------- HERO SECTION ------------------------- */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 550px;
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD_Su0q-YHN3irVAUyA4mbRpCiekcz9QvpNzti_MGmiYvY3J9hhmSceCB0qeYt_PThLDYhl7748_aX0VaXfV_RjrLgJZnt7FRIfIGhz7nzxrdHzGSQQSXRUP74mqmTaCC6wYtnX0niSazoe-rvX8uOh9nkSjqQj5hbAHLT_XnjSsV0lWZXcUclwSKMTo140RYoMPnFLdB0uu6aDYcetZ48iLvEsFOQX6R89O3J5IQhpTcDxOwtWn-pJtV_jht1-Sa2aizfQ4uBpV_zU");
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  justify-content: center;
+  padding: 140px 20px 40px;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Overlay Gradient */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(13,13,15,0.7), rgba(13,13,15,0.9));
+  z-index: 1;
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Headings */
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.hero-text h2 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #cccccc;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ------------------------- SEARCH BAR ------------------------- */
+.hero-search .search-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  overflow: hidden;
+  backdrop-filter: blur(14px);
+  transition: all 0.3s ease;
+}
+
+.hero-search .search-box:focus-within {
+  border-color: #ff5e1f;
+  box-shadow: 0 0 16px rgba(255,94,31,0.6);
+}
+
+/* Search Icon */
+.search-icon {
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cccccc;
+}
+
+.search-icon span {
+  font-size: 26px;
+}
+
+/* Input */
+.hero-search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 14px 12px;
+  font-size: 16px;
+  color: #fff;
+  outline: none;
+}
+
+.hero-search input::placeholder {
+  color: #aaaaaa;
+}
+
+/* Button */
+.hero-search button {
+  padding: 14px 22px;
+  background-color: #ff5e1f;
+  border: none;
+  font-weight: bold;
+  color: #0f0f0f;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 0 30px 30px 0;
+}
+
+.hero-search button:hover {
+  box-shadow: 0 0 18px rgba(255,94,31,0.7);
+  transform: scale(1.05);
+  background-color: #ff7a42;
+}
+
+/* ------------------------- RESPONSIVE ------------------------- */
+@media (max-width: 1024px) {
+  .hero-text h1 { font-size: 2.5rem; }
+  .hero-text h2 { font-size: 1.1rem; }
+}
+
+@media (max-width: 768px) {
+  .hero-section { padding: 100px 20px 30px; }
+  .hero-text h1 { font-size: 2.1rem; }
+  .hero-text h2 { font-size: 1rem; }
+
+  .hero-search .search-box {
+    flex-direction: column;
+    gap: 12px;
+    border-radius: 20px;
+  }
+
+  .hero-search input {
+    padding: 12px;
+    width: 100%;
+    border-radius: 20px;
+  }
+
+  .hero-search button {
+    width: 100%;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section { padding: 80px 15px 25px; }
+  .hero-text h1 { font-size: 1.75rem; }
+  .hero-text h2 { font-size: 0.9rem; }
+  .hero-search input { font-size: 14px; }
+  .hero-search button { font-size: 14px; padding: 12px; }
+}
