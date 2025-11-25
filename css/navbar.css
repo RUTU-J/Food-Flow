@@ -139,9 +139,10 @@
     .nav-right {
         position: absolute;
         top: 65px;
-        right: 0;
+        right: 10px;   /* margin from right */
+        left: 10px;    /* margin from left */
         background: rgba(26,26,29,0.98);
-        width: 100%;
+        width: auto;   /* let it take space according to left & right */
         max-height: 0;
         opacity: 0;
         overflow: hidden;
