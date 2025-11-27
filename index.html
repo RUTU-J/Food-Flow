@@ -6,8 +6,7 @@
     <title>FoodFlow Navbar</title>
     <link rel="stylesheet" href="/css/navbar.css" />
     <link rel="stylesheet" href="/css/footer.css" />
-      <link rel="stylesheet" href="/css/index.css" />
-
+    <link rel="stylesheet" href="/css/index.css" />
 
     <!-- bootstrap -->
 
@@ -18,9 +17,13 @@
       crossorigin="anonymous"
     />
 
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-
+    <script src="/js/navbar.js"></script>
 
     <!-- root css -->
     <link rel="stylesheet" href="/css/root.css" />
@@ -60,31 +63,130 @@
     </header>
 
     <main>
-<!-- hero section -->
-<section class="hero-section">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-text">
-      <h1>Your Next Meal, Delivered in a Flash.</h1>
-      <h2>Experience futuristic food delivery with the best restaurants in your area, seamlessly connected.</h2>
-    </div>
+      <!-- hero section -->
+      <section class="hero-section d-flex align-items-center position-relative">
+        <div class="hero-overlay"></div>
 
-    <div class="hero-search">
-      <div class="search-box">
-        <div class="search-icon">
-          <span class="material-symbols-outlined">search</span>
+        <div class="container hero-content">
+          <div class="row align-items-center">
+            <!-- Left Content -->
+            <div class="col-md-6 text-center text-md-start mb-4 mb-md-0">
+              <h1 class="hero-title">
+                Delicious Meals
+                <span class="text-gradient">Delivered Fast</span>
+              </h1>
+              <p class="hero-subtitle mt-3">
+                Discover top restaurants and your favorite dishes in your area,
+                all at your fingertips.
+              </p>
+
+              <!-- Desktop Search -->
+              <form class="hero-search d-none d-md-flex">
+                <span class="input-icon material-symbols-outlined">search</span>
+                <input
+                  type="text"
+                  class="form-control me-2"
+                  placeholder="Find restaurants or dishes..."
+                />
+                <button type="submit" class="btn btn-primary">
+                  <span class="material-symbols-outlined me-1">restaurant</span>
+                  Search
+                </button>
+              </form>
+
+              <!-- Mobile Search -->
+              <div class="hero-search-mobile d-md-none mt-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search..."
+                />
+                <span class="input-icon material-symbols-outlined">search</span>
+              </div>
+
+              <!-- Featured Food Icons -->
+              <div
+                class="hero-icons mt-4 justify-content-center justify-content-md-start"
+              >
+                <span class="material-symbols-outlined">local_pizza</span>
+                <span class="material-symbols-outlined">takeout_dining</span>
+                <span class="material-symbols-outlined">coffee</span>
+                <span class="material-symbols-outlined">cake</span>
+              </div>
+            </div>
+
+            <!-- Right Content Placeholder (Optional Image or Decoration) -->
+            <div class="col-md-6 d-none d-md-block position-relative">
+              <div class="hero-image">
+                <!-- Desktop does not use background image -->
+                <img
+                  src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&h=1600&w=900&q=80"
+                  alt="Delicious Food"
+                  class="img-fluid rounded-4 shadow-lg"
+                />
+                <span class="material-symbols-outlined floating-icon top-left"
+                  >local_cafe</span
+                >
+                <span
+                  class="material-symbols-outlined floating-icon bottom-right"
+                  >icecream</span
+                >
+              </div>
+            </div>
+          </div>
         </div>
-        <input type="text" placeholder="Find restaurants or dishes..." />
-        <button>Search</button>
-      </div>
-    </div>
-  </div>
-</section>
+      </section>
 
+      <!-- Explore Categories -->
 
-
+      <section>
+        <div class="container text-light">
+          <div class="row">
+            <div class="col-md-8">
+              <div class="row">
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                    <i class="fa-solid fa-pizza-slice icon"></i>
+                    Pizza
+                  </p>
+                </div>
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                    <i class="fa-solid fa-bowl-food icon"></i>
+                    Curry
+                  </p>
+                </div>
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                    <i class="fa-solid fa-cake-candles icon"></i>
+                    Cake
+                  </p>
+                </div>
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                    <i class="fa-solid fa-ice-cream icon"></i>
+                    Candy
+                  </p>
+                </div>
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                    <i class="fa-solid fa-burger icon"></i>
+                    Burger
+                  </p>
+                </div>
+                <div class="col-4 col-md-2">
+                  <p class="corners">
+                   <i class="fa-solid fa-drumstick-bite icon"></i>
+                  Non
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
-<!-- footer -->
+    <!-- footer -->
     <footer class="footer-section">
       <div class="footer-box">
         <div class="footer-highlight">
@@ -157,19 +259,5 @@
         </div>
       </div>
     </footer>
-
-    <script>
-      function toggleMenu() {
-        const navMenu = document.getElementById("navMenu");
-        const ham = document.getElementById("hamburgerBtn");
-
-        ham.classList.toggle("active");
-        navMenu.classList.toggle("active");
-
-        // Change icon
-        const icon = ham.querySelector(".material-symbols-outlined");
-        icon.textContent = ham.classList.contains("active") ? "close" : "menu";
-      }
-    </script>
   </body>
 </html>

@@ -1,23 +1,47 @@
-/* NAVBAR CONTAINER */
+/* ==========================
+   NAVBAR BASE STYLING
+========================== */
+
 .navbar {
     position: fixed;
-    top: 20px;
-    z-index: 999;
-    width: 90%;
-    max-width: 960px;
+    top: 0;
     left: 50%;
     transform: translateX(-50%);
+    width: calc(100% - 20px);
+    max-width: 960px;
+    z-index: 999;
     display: flex;
     align-items: center;
     justify-content: space-between;
     background: rgba(26,26,29,0.5);
     padding: 12px 22px;
-    border-radius: 20px;
+    border-radius: 0 0 20px 20px; 
     border: 1px solid rgba(255,255,255, 0.1);
     backdrop-filter: blur(12px);
+    transition: transform 0.4s ease, opacity 0.2s ease;
+    margin-top: 10px;
+    
 }
 
-/* LEFT LOGO */
+
+/* ==========================
+   NAVBAR SHOW / HIDE
+========================== */
+.navbar.hide {
+    transform: translate(-50%, -120%);
+    opacity: 0;
+}
+
+.navbar.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+
+/* ==========================
+   LEFT LOGO SECTION
+========================== */
+
 .nav-left {
     display: flex;
     align-items: center;
@@ -25,33 +49,51 @@
 }
 
 .logo {
+    margin-top:10px;
     color: #F1F1F1;
     font-size: 18px;
     font-weight: bold;
 }
 
-/* ICON */
 .icon {
     font-size: 26px;
     color: #ff5e1f;
+    margin-left: 2px;
 }
 
-/* HAMBURGER (MOBILE) */
+
+/* ==========================
+   HAMBURGER
+========================== */
+
 .hamburger {
     display: none;
     cursor: pointer;
     color: #F1F1F1;
 }
 
-/* RIGHT SECTION */
+.hamburger .material-symbols-outlined {
+    font-size: 30px;
+    transition: transform 0.3s ease, opacity 0.2s ease;
+}
+
+.hamburger.active .material-symbols-outlined {
+    transform: rotate(180deg);
+}
+
+
+/* ==========================
+   MENU / LINKS
+========================== */
+
 .nav-right {
     display: flex;
     align-items: center;
     gap: 35px;
     overflow: visible;
+    transition: max-height 0.4s ease, opacity 0.3s ease, transform 0.25s ease;
 }
 
-/* LINKS */
 .menu {
     display: flex;
     gap: 28px;
@@ -72,7 +114,11 @@
     color: #F1F1F1;
 }
 
-/* BUTTONS */
+
+/* ==========================
+   BUTTONS
+========================== */
+
 .buttons {
     display: flex;
     gap: 10px;
@@ -102,34 +148,25 @@
     border-radius: 12px;
     cursor: pointer;
     transition: .2s;
+    margin-right: 5px;
 }
 
 .btn-secondary:hover {
     background: rgba(255,255,255,0.18);
 }
 
-/* HAMBURGER ANIMATION */
-.hamburger .material-symbols-outlined {
-    font-size: 30px;
-    transition: transform 0.3s ease, opacity 0.2s ease;
-}
 
-/* MENU OPEN → X */
-.hamburger.active .material-symbols-outlined {
-    transform: rotate(180deg);
-}
-
-/* DROPDOWN ANIMATION */
-.nav-right {
-    transition: max-height 0.4s ease, opacity 0.3s ease, transform 0.25s ease;
-}
-
-
-/* ——————————————
-   RESPONSIVE DESIGN
-—————————————— */
+/* ==========================
+   RESPONSIVE — MOBILE
+========================== */
 
 @media (max-width: 800px) {
+
+    .navbar {
+        width: calc(100% - 30px); 
+        margin-top: 10px;         
+        border-radius: 14px;      
+    }
 
     .hamburger {
         display: flex;
@@ -140,10 +177,10 @@
     .nav-right {
         position: absolute;
         top: 65px;
-        right: 10px;   /* margin from right */
-        left: 10px;    /* margin from left */
+        right: 10px; 
+        left: 10px;  
         background: rgba(26,26,29,0.98);
-        width: auto;   /* let it take space according to left & right */
+        width: auto;   
         max-height: 0;
         opacity: 0;
         overflow: hidden;
@@ -155,7 +192,7 @@
     }
 
     .nav-right.active {
-        max-height: 300px;
+        max-height: 350px;
         opacity: 1;
         padding: 18px;
         gap: 18px;
