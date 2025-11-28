@@ -4,29 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FoodFlow Navbar</title>
+    <link rel="stylesheet" href="/css/index.css" />
     <link rel="stylesheet" href="/css/navbar.css" />
     <link rel="stylesheet" href="/css/footer.css" />
-    <link rel="stylesheet" href="/css/index.css" />
 
-    <!-- bootstrap -->
-
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
+    <!-- root css -->
+    <link rel="stylesheet" href="/css/root.css" />
+    <script src="/js/navbar.js"></script>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-
-    <script src="/js/navbar.js"></script>
-
-    <!-- root css -->
-    <link rel="stylesheet" href="/css/root.css" />
   </head>
   <body>
     <header class="navbar">
@@ -42,16 +32,24 @@
 
       <div class="nav-right" id="navMenu">
         <nav class="menu">
-          <a href="#"
+          <a href="index.html"
             ><span class="material-symbols-outlined">home</span> Home</a
           >
-          <a href="#"
+          <a href="restaurant.html"
             ><span class="material-symbols-outlined">receipt_long</span>
-            Orders</a
+            Restaurant</a
           >
-          <a href="#"
+          <a href="menu.html"
             ><span class="material-symbols-outlined"> person_play </span>
-            Profile</a
+            Menu</a
+          >
+          <a href="order-tracking.html"
+            ><span class="material-symbols-outlined"> person_play </span>
+            Order</a
+          >
+          <a href="checkout.html"
+            ><span class="material-symbols-outlined"> person_play </span>
+            Checkout</a
           >
         </nav>
 
@@ -142,6 +140,10 @@
       <section>
         <div class="container text-light">
           <div class="row">
+            <h4 class="fs-5 fs-md-2 fw-semibold mt-4 ms-2 mb-4">
+              Explore Categories
+            </h4>
+
             <div class="col-md-8">
               <div class="row">
                 <div class="col-4 col-md-2">
@@ -176,9 +178,131 @@
                 </div>
                 <div class="col-4 col-md-2">
                   <p class="corners">
-                   <i class="fa-solid fa-drumstick-bite icon"></i>
-                  Non
+                    <i class="fa-solid fa-drumstick-bite icon"></i>
+                    Non
                   </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- featured near you  -->
+
+      <section>
+        <div class="container">
+          <h4
+            class="fs-5 fs-md-3 fs-lg-2 fw-semibold mt-4 ms-2 mb-4 text-light"
+          >
+            Explore Food Items
+          </h4>
+
+          <!-- card1 -->
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="card bg-dark text-white custom-card">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTtnlWnaiVXj1IYIC-o91oxEJqombI3brMmVVUNvcWBrNMGJ1lEelFszxy8vrwho7oQR56xebcFlJYsENmTNvKU0hu3juj4yC_FSqA3-Qp_kOdQHUsjBbX_4ctrRVJu72Y6Gwm9ilIuXtNrT3XBmFHZ8K7Fk4lAMOlEgTVuy1jKumyeDPQ0uIAnd8nL2ZttIWvRQvXpaAFkI0Uf5mAHLa_GeD6y_HMgRnu8hbrCO8k25SSGisRSq6Ez11HUp1qEw6E64M6vvuo1UQ"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h4 class="card-title fw-semibold">Golden Spoon</h4>
+
+                  <p class="card-text">Itlian,Pizza</p>
+                  <span>😋 </span><span class="rating">4.5</span> <br />
+                  <a
+                    href="#"
+                    class="btn custom-btn mt-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#card1Modal"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> More details
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- card2 -->
+            <!-- duplicate same div 3 more times -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="card bg-dark text-white custom-card">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTtnlWnaiVXj1IYIC-o91oxEJqombI3brMmVVUNvcWBrNMGJ1lEelFszxy8vrwho7oQR56xebcFlJYsENmTNvKU0hu3juj4yC_FSqA3-Qp_kOdQHUsjBbX_4ctrRVJu72Y6Gwm9ilIuXtNrT3XBmFHZ8K7Fk4lAMOlEgTVuy1jKumyeDPQ0uIAnd8nL2ZttIWvRQvXpaAFkI0Uf5mAHLa_GeD6y_HMgRnu8hbrCO8k25SSGisRSq6Ez11HUp1qEw6E64M6vvuo1UQ"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h4 class="card-title fw-semibold">Golden Spoon</h4>
+
+                  <p class="card-text cuisine">Italian · Pizza</p>
+
+                  <div class="rating-row">
+                    <span class="emoji">😋</span>
+                    <span class="rating">4.5</span>
+                  </div>
+
+                   <a
+                    href="#"
+                    class="btn custom-btn mt-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#card2Modal"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> More details
+                  </a>
+                  
+                </div>
+              </div>
+            </div>
+            <!-- card 3 -->
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="card bg-dark text-white custom-card">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTtnlWnaiVXj1IYIC-o91oxEJqombI3brMmVVUNvcWBrNMGJ1lEelFszxy8vrwho7oQR56xebcFlJYsENmTNvKU0hu3juj4yC_FSqA3-Qp_kOdQHUsjBbX_4ctrRVJu72Y6Gwm9ilIuXtNrT3XBmFHZ8K7Fk4lAMOlEgTVuy1jKumyeDPQ0uIAnd8nL2ZttIWvRQvXpaAFkI0Uf5mAHLa_GeD6y_HMgRnu8hbrCO8k25SSGisRSq6Ez11HUp1qEw6E64M6vvuo1UQ"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h4 class="card-title fw-semibold">Golden Spoon</h4>
+
+                  <p class="card-text">Itlian,Pizza</p>
+                  <span>😋 </span><span class="rating">4.5</span> <br />
+                                     <a
+                    href="#"
+                    class="btn custom-btn mt-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#card3Modal"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> More details
+                  </a>
+                  
+                </div>
+              </div>
+            </div>
+            <!-- card 4 -->
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="card bg-dark text-white custom-card">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTtnlWnaiVXj1IYIC-o91oxEJqombI3brMmVVUNvcWBrNMGJ1lEelFszxy8vrwho7oQR56xebcFlJYsENmTNvKU0hu3juj4yC_FSqA3-Qp_kOdQHUsjBbX_4ctrRVJu72Y6Gwm9ilIuXtNrT3XBmFHZ8K7Fk4lAMOlEgTVuy1jKumyeDPQ0uIAnd8nL2ZttIWvRQvXpaAFkI0Uf5mAHLa_GeD6y_HMgRnu8hbrCO8k25SSGisRSq6Ez11HUp1qEw6E64M6vvuo1UQ"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h4 class="card-title fw-semibold">Golden Spoon</h4>
+
+                  <p class="card-text">Itlian,Pizza</p>
+                  <span>😋 </span><span class="rating">4.5</span> <br />
+                                     <a
+                    href="#"
+                    class="btn custom-btn mt-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#card4Modal"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> More details
+                  </a>
                 </div>
               </div>
             </div>
@@ -259,5 +383,126 @@
         </div>
       </div>
     </footer>
+
+    <!-- modals goes here  -->
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="card1Modal"
+      tabindex="-1"
+      aria-labelledby="card1Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content bg-dark text-light">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="card1Label">Golden Spoon</h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="text-light fw-bold mb-3">
+              <i class="fa-solid fa-hotel me-2 text-warning"></i>Hotel Golden
+              Spoon
+            </h5>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-utensils me-2 text-info"></i>
+              Premium multi-cuisine restaurant known for its authentic flavors
+              and elegant ambiance.
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-star me-2 text-warning"></i>
+              Specialties include North Indian, Chinese, and Continental dishes.
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-clock me-2 text-primary"></i>
+              Timings: 11:00 AM – 11:30 PM
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-location-dot me-2 text-danger"></i>
+              Location: Near City Center, Main Road
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-people-group me-2 text-success"></i>
+              Ideal for family dining, corporate dinners, and celebrations.
+            </p>
+
+            <p class="text-light mb-0 fst-italic">
+              <i class="fa-solid fa-comments me-2 text-secondary"></i>
+              “Great taste, cozy environment, and excellent service!”
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <!-- modal 2 -->
+    <div
+      class="modal fade"
+      id="card2Modal"
+      tabindex="-1"
+      aria-labelledby="card1Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content bg-dark text-light">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="card1Label">Golden Spoon</h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="text-light fw-bold mb-3">
+              <i class="fa-solid fa-hotel me-2 text-warning"></i>Hotel Golden
+              Spoon
+            </h5>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-utensils me-2 text-info"></i>
+              Premium multi-cuisine restaurant known for its authentic flavors
+              and elegant ambiance.
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-star me-2 text-warning"></i>
+              Specialties include North Indian, Chinese, and Continental dishes.
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-clock me-2 text-primary"></i>
+              Timings: 11:00 AM – 11:30 PM
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-location-dot me-2 text-danger"></i>
+              Location: Near City Center, Main Road
+            </p>
+
+            <p class="text-light mb-2">
+              <i class="fa-solid fa-people-group me-2 text-success"></i>
+              Ideal for family dining, corporate dinners, and celebrations.
+            </p>
+
+            <p class="text-light mb-0 fst-italic">
+              <i class="fa-solid fa-comments me-2 text-secondary"></i>
+              “Great taste, cozy environment, and excellent service!”
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

@@ -221,7 +221,6 @@
 }
 
 
-
 /* explore categories  */
 .corners {
   border: 1px solid gray; 
@@ -230,14 +229,131 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  cursor: pointer;
+  transition: transform 0.25s ease, color 0.25s ease;
+  width: 100%;           /* makes all equal */
+  justify-content: center;
+  text-align: center;
 }
+
 
 .corners:hover {
   color: #ffb86c;
-  .icon-color {
-  color : #ff5e1f;
+  transform: scale(1.08);
 }
-  
+
+.corners:hover .icon {
+  color: #ff5e1f;
 }
 
 
+/* image cards buttons   */
+
+.custom-card {
+  border-radius: 25px !important;
+  overflow: hidden;
+  border: 1px solid black;
+}
+
+.custom-card .card-img-top {
+  border-radius: 0 !important;
+  object-fit: cover;
+}
+
+.card {
+  height: auto;
+  overflow: hidden;
+  border-radius: 25px;     /* rounded card */
+  border: 1px solid black;  /* optional: visible border */
+}
+/* ======================================
+   CARD UI — PREMIUM MODERN STYLE
+====================================== */
+
+/* card base */
+.card {
+  transition: transform .25s ease, box-shadow .25s ease;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+/* hover effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 8px 25px rgba(255, 94, 31, 0.28);
+  outline: 1px solid rgba(255,94,31,0.35);
+}
+
+/* card image */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform .35s ease-out;
+}
+
+/* img zoom on hover */
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* inside content */
+.card-body {
+  padding: 14px;
+}
+
+/* title */
+.card-title {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-shadow: 0px 2px 4px rgba(0,0,0,0.25);
+  color: white;
+}
+
+/* text */
+.card-text {
+  font-size: 0.86rem;
+  color: rgba(200,200,200,0.85);
+  margin-bottom: 12px;
+  line-height: 1.25rem;
+}
+
+/* rating stars */
+.rating {
+  color:#FFC736;
+  transition: .3s;
+}
+
+.rating:hover {
+  filter: brightness(1.4);
+}
+
+/* button */
+.card .btn.custom-btn {
+   background: linear-gradient(90deg, #ff5e1f, #ffb86c) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 20px !important;
+  font-weight: 300 !important;
+  padding: 8px 18px !important;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card .btn.custom-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(255,94,31,0.7);
+}
+
+
+
+/* modal csss */
+.btn-close:hover {
+  background-color :#ff5e1f;
+  /* filter: invert(1) brightness(300%); */
+  transform: scale(1.2);
+  transition: .2s;
+}
