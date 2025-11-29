@@ -61,12 +61,14 @@
   font-weight: 700;
   color: #fff;
 }
-
 .hero-title .text-gradient {
   background: linear-gradient(90deg, #ff5e1f, #ffb86c);
+  background-clip: text;
   -webkit-background-clip: text;
+  color: transparent;
   -webkit-text-fill-color: transparent;
 }
+
 
 .hero-subtitle {
   font-size: 1rem;
@@ -406,6 +408,57 @@
 .offer-p {
   color: gray;
 }
+.price, .star, .reviews {
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+.price {
+  color: #ff5e1f;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.star {
+  color: #ffb86c;
+  font-size: 19px;
+}
+
+.reviews {
+  color: gray;
+  font-size: 18px;
+}
+
+/* SAME HOVER FOR ALL */
+.price:hover, 
+.star:hover, 
+.reviews:hover {
+  background: linear-gradient(90deg, #ff5e1f, #ffb86c);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+/* cust-btn */
+.cust-btn {
+  background: linear-gradient(90deg, #ff5e1f, #ffb86c) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 20px !important;
+  font-weight: 400 !important;
+  padding: 7px 16px !important;
+  font-size: 0.85rem !important;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.cust-btn:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
 
 /* small-screen tweak (optional): reduce size a bit on very small phones */
 @media (max-width: 420px) {
@@ -416,3 +469,6 @@
     font-size: 14px;
   }
 }
+
+
+
