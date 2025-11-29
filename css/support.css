@@ -1,0 +1,59 @@
+.background-color {
+    background-color: rgba(100, 116, 139, 0.5);
+backdrop-filter: blur(4px); /* Tailwind default for backdrop-blur */
+
+
+}
+
+.help-section {
+  background: #0d0d0d; /* page dark background */
+}
+
+.help-box {
+  background: #141414;
+  border-radius: 25px;
+  max-width: 900px;
+  color: #fff;
+}
+
+.help-title {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.help-subtitle {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* Search box */
+.search-wrapper {
+  background: #1d1d1d;
+  padding: 14px 20px;
+  border-radius: 40px;
+  max-width: 550px;
+  gap: 12px;
+}
+
+.search-icon {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.search-input {
+  background: transparent !important;
+  border: none !important;
+  color: #fff;
+  box-shadow: none !important;
+}
+
+.search-input::placeholder {
+  color: #fff !important;
+}
+
+/* Responsive text */
+@media (max-width: 575px) {
+  .help-title {
+    font-size: 32px;
+  }
+}
