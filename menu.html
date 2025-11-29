@@ -17,85 +17,13 @@
 
     <style>
         body {
-            background: #0e0e0e;
+
             color: #fff;
-            font-family: Arial, sans-serif;
-        }
 
-        .search-bar {
-            background: #1a1a1a;
-            border-radius: 30px;
-            border: none;
-            padding: 12px 20px;
-            color: #fff;
-        }
-
-        .tag-btn {
-            border-radius: 25px;
-            padding: 6px 18px;
-            transition: 0.3s ease-in-out;
-        }
-
-        .tag-btn:hover {
-            background: #ffa726 !important;
-            color: #000 !important;
-            transform: scale(1.1);
-            box-shadow: 0 0 12px #ffa726;
-        }
-
-        .food-card {
-            background: #1a1a1a;
-            border-radius: 15px;
-            overflow: hidden;
-            padding-bottom: 15px;
-            transition: 0.3s;
-            height: 100%;
-            border: 2px solid red;
-        }
-
-        .food-card img {
-            height: 180px;
-            width: 100%;
-            object-fit: cover;
-        }
-
-        .food-card:hover {
-            transform: translateY(-10px);
-            cursor: pointer;
-        }
-
-        /* Default shadow */
-        .food-card {
-            background: #1a1a1a;
-            border-radius: 15px;
-            overflow: hidden;
-            padding-bottom: 15px;
-            transition: 0.3s;
-            height: 100%;
-            border: 2px solid red;
-            box-shadow: 0 0 12px rgba(255, 0, 0, 0.2);
-
-        }
-
-        /* Hover shadow  */
-        .food-card:hover {
-            transform: translateY(-10px);
-            cursor: pointer;
-            box-shadow: 0 0 25px rgba(255, 70, 70, 0.8);
-
-        }
-
-
-        .price {
-            color: #ffa726;
-            font-weight: bold;
-            font-size: 1.1rem;
-        }
-
-        /* Modal Image */
-        .modal-img {
-            width: 100%;
-            border-radius: 10px;
+            margin: 0;
+            font-family: Poppins, sans-serif;
+            background: #0D0D0F;
+            /* background-dark */
         }
     </style>
 
@@ -116,15 +44,30 @@
 
         <div class="nav-right" id="navMenu">
             <nav class="menu">
-                <a href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
-                <a href="restaurant.html"><span class="material-symbols-outlined">receipt_long</span>
-                    Restaurant</a>
-                <a href="menu.html"><span class="material-symbols-outlined"> person_play </span>
-                    Menu</a>
-                <a href="order-tracking.html"><span class="material-symbols-outlined"> person_play </span>
-                    Order</a>
-                <a href="checkout.html"><span class="material-symbols-outlined"> person_play </span>
-                    Checkout</a>
+                <a href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    Home
+                </a>
+
+                <a href="restaurant.html">
+                    <span class="material-symbols-outlined">restaurant</span>
+                    Restaurant
+                </a>
+
+                <a href="menu.html">
+                    <span class="material-symbols-outlined">menu_book</span>
+                    Menu
+                </a>
+
+                <a href="order-tracking.html">
+                    <span class="material-symbols-outlined">local_shipping</span>
+                    Order
+                </a>
+
+                <a href="checkout.html">
+                    <span class="material-symbols-outlined">shopping_cart_checkout</span>
+                    Checkout
+                </a>
             </nav>
 
             <div class="buttons">
@@ -139,12 +82,12 @@
     <main>
         <!-- Menu Section Start -->
 
-        <section>
+        <section class="menu-section">
 
-            <div class="container py-5 px-5">
+            <div class="container menu-contant py-5 px-5">
 
-                <h2 class="text-center fw-bold">What are you craving?</h2>
-                <p class="text-center text-secondary">Discover delicious meals from our curated menu.</p>
+                <h1 class="menu-title text-center fw-bold">What are you craving?</h1>
+                <p class=" menu-subtitle text-center text-secondary">Discover delicious meals from our curated menu.</p>
 
                 <!-- Search -->
                 <div class="d-flex justify-content-center my-4">
@@ -165,7 +108,7 @@
 
         <!-- Cards Section -->
         <section>
-            <div class="container">
+            <div class="container ">
                 <div class="row g-4">
 
                     <!-- ===== CARD 1 ===== -->
