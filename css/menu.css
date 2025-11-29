@@ -22,7 +22,7 @@
             box-shadow: 0 0 12px #ffa726;
         }
 
-        .food-card {
+        /* .food-card {
             background: #1a1a1a;
             border-radius: 15px;
             overflow: hidden;
@@ -30,7 +30,7 @@
             transition: 0.3s;
             height: 100%;
             border: 2px solid black;
-        }
+        } */
 
         .food-card img {
             height: 180px;
@@ -51,7 +51,7 @@
             padding-bottom: 15px;
             transition: 0.3s;
             height: 100%;
-            border: 2px solid red;
+            border: 2px solid black;
             box-shadow: 0 0 12px rgba(255, 0, 0, 0.2);
 
         }
