@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu Page</title>
+    <title>Restaurant page</title>
 
     <!-- Google Material Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
@@ -24,9 +24,102 @@
 
     <!-- root css -->
     <link rel="stylesheet" href="/css/root.css" />
+
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <style>
+        body {
+            background: #0d0d0d;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .search-box {
+            background: black;
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid #333;
+        }
+
+        .search-input {
+            background: white;
+            border: none;
+            height: 50px;
+            color: white;
+            transform: translateY(-8px) scale(1.03);
+        }
+
+        .filter-btn {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #bbb;
+            transition: 0.3s;
+        }
+
+        .filter-btn:hover {
+            background: #ff7300;
+            color: white;
+            border-color: #ff7300;
+        }
+
+        /* -------------------------
+           RESTAURANT CARD HOVER
+           ------------------------- */
+        .restaurant-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 16px;
+            padding: 12px;
+            transition: all 0.35s ease;
+            transform: translateY(0px);
+        }
+
+        .restaurant-card:hover {
+            border-color: orange;
+            box-shadow: 0 0 25px rgba(255, 115, 0, 0.4);
+            transform: translateY(-8px) scale(1.03);
+        }
+
+        .restaurant-img {
+            height: 150px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.35s ease;
+        }
+
+        .restaurant-card:hover .restaurant-img {
+            transform: scale(1.08);
+        }
+
+        .offer-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: #ff7300;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+
+        .text-muted-custom {
+            color: #bbb;
+        }
+
+        .rating {
+            color: #ffd43b;
+            font-size: 15px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 
-<body>
+<body class="p-4">
     <header class="navbar">
         <div class="nav-left">
             <span class="material-symbols-outlined icon">grid_view</span>
@@ -52,71 +145,411 @@
         </div>
     </header>
 
-    
+    <div class="container">
 
-    <!-- Footer -->
-    <footer class="footer-section">
-        <div class="footer-box">
-            <div class="footer-highlight">
-                <div class="footer-highlight-inner"></div>
+        <!-- Location Section -->
+        <div class="d-flex justify-content-between align-items-center mb-3 mt-3">
+            <div>
+                <h3 class="fw-bold">Current Location</h3>
+                <p class="text-muted-custom mb-0">123 Main Ave, Cyber City</p>
             </div>
 
-            <div class="footer-grid">
-                <div class="footer-left">
-                    <h3>Stay in the Loop</h3>
-                    <p>Get the latest updates, exclusive deals, and culinary inspirations delivered straight to
-                        your
-                        inbox.</p>
+        </div>
 
-                    <form class="footer-form">
-                        <div class="footer-input-box">
-                            <span class="material-symbols-outlined footer-mail">mail</span>
-                            <input type="email" placeholder="your.email@example.com" />
+        <!-- Search Box -->
+        <div class="search-box mb-4">
+            <input type="text" class="form-control search-input mb-3" placeholder="Search for restaurants or dishes...">
+
+            <div class="d-flex gap-2 flex-wrap">
+                <button class="filter-btn">🍕 Pizza</button>
+                <button class="filter-btn">🍔 Burger</button>
+                <button class="filter-btn">🍱 Sushi</button>
+                <button class="filter-btn">🥗 Healthy</button>
+                <button class="filter-btn">🍜 Noodles</button>
+                <button class="filter-btn">🍰 Dessert</button>
+            </div>
+
+        </div>
+
+        <!-- Featured Restaurants -->
+        <div class="d-flex justify-content-between mb-3">
+            <h4 class="fw-bold">Featured Restaurants</h4>
+            <span class="text-muted-custom">Sort by: Recommended</span>
+        </div>
+
+        <!-- Restaurant Cards Grid -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal1">
+                    <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg" class="restaurant-img">
+
+                    <div class="offer-badge">50% OFF</div>
+
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Pizza Palace</h5>
+                        <p class="text-muted-custom">Italian, Pizza</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.5</span>
+                            <span class="text-muted-custom">25–35 min</span>
                         </div>
-                        <button type="submit">Sign Up</button>
-                    </form>
-                </div>
-
-                <div class="footer-links">
-                    <div>
-                        <h4>Company</h4>
-                        <a href="#">About Us</a>
-                        <a href="#">Careers</a>
-                        <a href="#">Press</a>
-                    </div>
-                    <div>
-                        <h4>Support</h4>
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
-                        <a href="#">Help & FAQ</a>
-                    </div>
-                    <div>
-                        <h4>Platform</h4>
-                        <a href="#">Partner with Us</a>
-                        <a href="#">For Restaurants</a>
                     </div>
                 </div>
             </div>
 
-            <div class="footer-bottom">
-                <p>© 2024 FoodFlow. All Rights Reserved.</p>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal2">
+                    <img src="https://images.pexels.com/photos/4109233/pexels-photo-4109233.jpeg"
+                        class="restaurant-img">
 
-                <div class="social-icons">
-                    <a href="#">
-                        <div class="icon-box"><span class="material-symbols-outlined icon-svg">camera</span>
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Burger Barn</h5>
+                        <p class="text-muted-custom">American, Burgers</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.7</span>
+                            <span class="text-muted-custom">20–30 min</span>
                         </div>
-                    </a>
-                    <a href="#">
-                        <div class="icon-box"><span class="material-symbols-outlined icon-svg">thumb_up</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal3">
+                    <img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg"
+                        class="restaurant-img">
+
+                    <div class="offer-badge">FREE</div>
+
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Sushi Station</h5>
+                        <p class="text-muted-custom">Japanese, Sushi</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.8</span>
+                            <span class="text-muted-custom">35–45 min</span>
                         </div>
-                    </a>
-                    <a href="#">
-                        <div class="icon-box"><span class="material-symbols-outlined icon-svg">work</span></div>
-                    </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal4">
+                    <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" class="restaurant-img">
+
+                    <div class="offer-badge">20% OFF</div>
+
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Café Brew House</h5>
+                        <p class="text-muted-custom">Café, Beverages</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.6</span>
+                            <span class="text-muted-custom">15–20 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal5">
+                    <img src="https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg" class="restaurant-img">
+
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Tasty Bites</h5>
+                        <p class="text-muted-custom">Indian, Snacks</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.4</span>
+                            <span class="text-muted-custom">25–30 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-md-4">
+                <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal6">
+                    <img src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg"
+                        class="restaurant-img">
+
+                    <div class="offer-badge">30% OFF</div>
+
+                    <div class="mt-3">
+                        <h5 class="fw-bold">Fresh Bowl</h5>
+                        <p class="text-muted-custom">Healthy, Salads</p>
+
+                        <div class="d-flex justify-content-between">
+                            <span class="rating"><span class="material-symbols-outlined">star</span> 4.3</span>
+                            <span class="text-muted-custom">20–25 min</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </footer>
+        <!-- Modal 1: Pizza Palace -->
+        <div class="modal fade" id="modal1">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Pizza Palace</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>The two companies became competitors and found early success, partly due to the rise in
+                            popularity of arcade games during the late 1970s and early 1980s. The type of animatronics
+                            used in the ShowBiz Pizza chain distinguished it from its rival, which offered many of the
+                            same services. When Pizza Time Theatre declared bankruptcy in 1984, ShowBiz merged with the
+                            struggling franchise to settle a former court settlement mandate, forming ShowBiz Pizza
+                            Time. Following a severing of ties with CEI in 1990, ShowBiz Pizza locations were rebranded
+                            as Chuck E. Cheese locations, which took several years to complete.Authentic Italian pizzas
+                            made with fresh ingredients. Stone-oven baked.
+                            Pizza Palace was founded in 1961 in Santa Barbara by Bill Smith and Chuck Gerhardt, and by
+                            1969, it had 28 locations across Southern California. In 1969, it was purchased by the Saga
+                            Corporation and merged with Straw Hat Pizza to become "Straw Hat Pizza Palace", creating a
+                            combined chain of 48 locations. The original Pizza Palace was a pioneer in the quick-service
+                            restaurant (QSR) model and was known for having live music in the evenings.
+                        </p>
+                        <p>⭐ Rating: 4.5 | ⏱ Delivery: 25–35 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2: Burger Barn -->
+        <div class="modal fade" id="modal2">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Burger Barn</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/4109233/pexels-photo-4109233.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>There are multiple businesses named "Burger Barn" or with similar names, and their histories
+                            vary. One is the Burger Barn in Canada, founded by Jason Hill, who wanted to create a better
+                            burger. Another is The Burger Barn Cafe in Pune, India, which is known for its "WTF burger".
+                            Burger Barn (Canada): Founded by Jason Hill, the company started with the goal of creating a
+                            superior burger, according to itsJuicy American burgers grilled to perfection, with fresh
+                            fries.There are multiple businesses named "Burger Barn" or with similar names, and their
+                            histories vary. One is the Burger Barn in Canada, founded by Jason Hill, who wanted to
+                            create a better burger. Another is The Burger Barn Cafe in Pune, India, which is known for
+                            its "WTF burger".
+                            Burger Barn (Canada): Founded by Jason Hill, the company started with the goal of creating a
+                            superior burger, according to its</p>
+                        <p>⭐ Rating: 4.7 | ⏱ Delivery: 20–30 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3: Sushi Station -->
+        <div class="modal fade" id="modal3">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Sushi Station</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/3577564/pexels-photo-3577564.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>Fresh sushi rolls & sashimi prepared by expert Japanese chefs.
+                            From 1 September 2009, the YO! Sushi in Whiteleys Shopping Centre launched its takeaway and
+                            delivery services, allowing customers to go into the restaurant and order their food or
+                            order online to get food delivered to their homes.[7]
+
+                            By June 2014, the company had more than seventy restaurants.[3] In October 2016, the company
+                            opened its first American stand alone restaurant in Boston, Massachusetts, and a few months
+                            later, in the Flatiron District in Manhattan, in March 2017.[8] The company had five
+                            restaurants in North America, but all of them have since closed.
+
+                            On 31 July 2024, YO! Sushi's parent company Snowfox rebranded to The Wonderfield Group, YO!
+                            Sushi and other businesses in their portfolio would be phased out for the Wonderfield
+                            branding.
+                        </p>
+                        <p>⭐ Rating: 4.8 | ⏱ Delivery: 35–45 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 4: Café Brew House -->
+        <div class="modal fade" id="modal4">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Café Brew House</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>Freshly brewed coffee, pastries, and premium beverages.
+                            In 17th- and 18th-century England, coffeehouses served as public social places where men
+                            would meet for conversation and commerce. For the price of a penny, customers purchased a
+                            cup of coffee and admission. Travellers introduced coffee as a beverage to England during
+                            the mid-17th century; previously it had been consumed mainly for its supposed medicinal
+                            properties. Coffeehouses also served tea and hot chocolate as well as a light meal.
+
+                            The historian Brian Cowan describes English coffeehouses as "places where people gathered to
+                            drink coffee, learn the news of the day, and perhaps to meet with other local residents and
+                            discuss matters of mutual concern."[1] The absence of alcohol created an atmosphere in which
+                            it was possible to engage in more serious conversation than in an alehouse. Coffeehouses
+                            also played an important role in the development of financial markets and newspapers.
+                        </p>
+                        <p>⭐ Rating: 4.6 | ⏱ Delivery: 15–20 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 5: Tasty Bites -->
+        <div class="modal fade" id="modal5">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Tasty Bites</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>Delicious Indian snacks, chaats, and street-food favourites.
+                            Preparation and packaging
+                            Tasty Bite meals are sealed in a multi-layer retort pouch and have a shelf life of up to 18
+                            months. During the manufacturing process, the pouches are filled with food, sealed, and
+                            cooked in a retort oven under high temperature and pressure.
+
+                            Tasty Bite products are manufactured at its Bhandgaon plant in India. The vegetables used
+                            are partially grown on a private farm owned and managed by the company, though the rest of
+                            the vegetables are procured through traders from local markets.
+                        </p>
+                        <p>⭐ Rating: 4.4 | ⏱ Delivery: 25–30 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 6: Fresh Bowl -->
+        <div class="modal fade" id="modal6">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5>Fresh Bowl</h5>
+                        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <img src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg"
+                            class="img-fluid rounded mb-3">
+                        <p>Healthy salads, fresh bowls, and clean-eating meals.
+                            A bowl is a typically round dish or container generally used for preparing, serving,
+                            storing, or consuming food. The interior of a bowl is characteristically shaped like a
+                            spherical cap, with the edges and the bottom, forming a seamless curve. This makes bowls
+                            especially suited for holding liquids and loose food, as the contents of the bowl are
+                            naturally concentrated in its center by the force of gravity. The exterior of a bowl is
+                            typically round but may vary in shape, including rectangular designs.
+
+                            The size of bowls varies from small bowls used to hold a single serving of food to large
+                            bowls, such as punch bowls or salad bowls, that are often used to hold or store more than
+                            one portion of food. There is some overlap between bowls, cups, and plates. Very small
+                            bowls, such as the tea bowl, are often called cups, while plates with especially deep wells
+                            are often called bowls.
+                        </p>
+                        <p>⭐ Rating: 4.3 | ⏱ Delivery: 20–25 mins</p>
+                        <button class="btn btn-warning w-100 fw-bold">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <!-- Footer -->
+        <footer class="footer-section">
+            <div class="footer-box">
+                <div class="footer-highlight">
+                    <div class="footer-highlight-inner"></div>
+                </div>
+
+                <div class="footer-grid">
+                    <div class="footer-left">
+                        <h3>Stay in the Loop</h3>
+                        <p>Get the latest updates, exclusive deals, and culinary inspirations delivered straight to
+                            your
+                            inbox.</p>
+
+                        <form class="footer-form">
+                            <div class="footer-input-box">
+                                <span class="material-symbols-outlined footer-mail">mail</span>
+                                <input type="email" placeholder="your.email@example.com" />
+                            </div>
+                            <button type="submit">Sign Up</button>
+                        </form>
+                    </div>
+
+                    <div class="footer-links">
+                        <div>
+                            <h4>Company</h4>
+                            <a href="#">About Us</a>
+                            <a href="#">Careers</a>
+                            <a href="#">Press</a>
+                        </div>
+                        <div>
+                            <h4>Support</h4>
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Help & FAQ</a>
+                        </div>
+                        <div>
+                            <h4>Platform</h4>
+                            <a href="#">Partner with Us</a>
+                            <a href="#">For Restaurants</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2024 FoodFlow. All Rights Reserved.</p>
+
+                    <div class="social-icons">
+                        <a href="#">
+                            <div class="icon-box"><span class="material-symbols-outlined icon-svg">camera</span>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="icon-box"><span class="material-symbols-outlined icon-svg">thumb_up</span>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="icon-box"><span class="material-symbols-outlined icon-svg">work</span></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
 
 </body>
 
