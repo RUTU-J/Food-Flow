@@ -1,0 +1,111 @@
+ body {
+     background: #0d0d0d;
+     color: white;
+     font-family: Arial, sans-serif;
+ }
+
+ .search-box {
+     background: black;
+     padding: 25px;
+     border-radius: 16px;
+     border: 1px solid #333;
+ }
+
+ .search-input {
+     background: black;
+     border: none;
+     height: 50px;
+     color: white;
+     transform: translateY(-8px) scale(1.03);
+ }
+
+ .filter-btn {
+     background: #1a1a1a;
+     border: 1px solid white;
+     padding: 8px 14px;
+     border-radius: 20px;
+     font-size: 14px;
+     color: #bbb;
+     transition: 0.3s;
+ }
+
+ .filter-btn:hover {
+     background: #ff7300;
+     color: white;
+     border-color: #ff7300;
+ }
+
+ /* -------------------------
+           RESTAURANT CARD HOVER
+           ------------------------- */
+ .restaurant-card {
+     background: #1a1a1a;
+     border: 1px solid orange;
+     border-radius: 16px;
+     padding: 12px;
+     transition: all 0.35s ease;
+
+ }
+
+ .restaurant-card:hover {
+     border-color: red;
+     box-shadow: 0 0 25px red;
+     transform: translateY(-8px) scale(1.03);
+ }
+
+ .restaurant-img {
+     height: 250px;
+     width: 100%;
+     object-fit: cover;
+     border-radius: 12px;
+     transition: transform 0.35s ease;
+ }
+
+ @media (max-width: 767px) {
+     .search_bar {
+         display: none;
+     }
+
+     .menu-content {
+         text-align: center;
+     }
+ }
+
+
+ @media (min-width: 768px) {
+     .menu-title {
+         font-size: 3rem;
+     }
+
+     .menu-subtitle {
+         font-size: 1.125rem;
+     }
+
+     .menu-section .col-md-6:first-child {
+         padding-right: 3rem;
+     }
+ }
+
+
+ @media (min-width: 1200px) {
+     .menu-title {
+         font-size: 4rem;
+     }
+
+     .menu-subtitle {
+         font-size: 1.25rem;
+     }
+ }
+
+
+
+
+ /* .text-muted-custom {
+     color: #bbb;
+ }
+
+ .rating {
+     color: #ffd43b;
+     font-size: 15px;
+     font-weight: bold;
+ } */
