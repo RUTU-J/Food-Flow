@@ -6,13 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Restaurant page</title>
 
-    <!-- Google Material Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
 
     <!-- CSS Files -->
     <link rel="stylesheet" href="/css/navbar.css" />
     <link rel="stylesheet" href="/css/footer.css" />
-    <link rel="stylesheet" href="/css/menu.css" />
+
 
 
     <!-- Bootstrap -->
@@ -25,8 +23,7 @@
     <!-- root css -->
     <link rel="stylesheet" href="/css/root.css" />
 
-    <!-- Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
 
     <style>
         body {
@@ -71,51 +68,75 @@
            ------------------------- */
         .restaurant-card {
             background: #1a1a1a;
-            border: 1px solid #333;
+            border: 1px solid orange;
             border-radius: 16px;
             padding: 12px;
             transition: all 0.35s ease;
-            transform: translateY(0px);
+
         }
 
         .restaurant-card:hover {
-            border-color: orange;
-            box-shadow: 0 0 25px rgba(255, 115, 0, 0.4);
+            border-color: red;
+            box-shadow: 0 0 25px red;
             transform: translateY(-8px) scale(1.03);
         }
 
         .restaurant-img {
-            height: 150px;
+            height: 250px;
             width: 100%;
             object-fit: cover;
             border-radius: 12px;
             transition: transform 0.35s ease;
         }
 
-        .restaurant-card:hover .restaurant-img {
-            transform: scale(1.08);
+        @media (max-width: 767px) {
+            .search_bar {
+                display: none;
+            }
+
+            .menu-content {
+                text-align: center;
+            }
         }
 
-        .offer-badge {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            background: #ff7300;
-            padding: 4px 10px;
-            font-size: 12px;
-            font-weight: bold;
-            border-radius: 20px;
+
+        @media (min-width: 768px) {
+            .menu-title {
+                font-size: 3rem;
+            }
+
+            .menu-subtitle {
+                font-size: 1.125rem;
+            }
+
+            .menu-section .col-md-6:first-child {
+                padding-right: 3rem;
+            }
         }
 
-        .text-muted-custom {
+
+        @media (min-width: 1200px) {
+            .menu-title {
+                font-size: 4rem;
+            }
+
+            .menu-subtitle {
+                font-size: 1.25rem;
+            }
+        }
+
+
+
+
+        /* .text-muted-custom {
             color: #bbb;
-        }
+        }  */
 
-        .rating {
+        /* .rating {
             color: #ffd43b;
             font-size: 15px;
             font-weight: bold;
-        }
+        } */
     </style>
 </head>
 
@@ -183,13 +204,14 @@
             <!-- Card 1 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal1">
-                    <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg" class="restaurant-img">
+                    <img src="img_s/Pizza Palace.jpg" class="restaurant-img" alt="img-fluid">
 
                     <div class="offer-badge">50% OFF</div>
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Pizza Palace</h5>
                         <p class="text-muted-custom">Italian, Pizza</p>
+                        <div class="price">$15.99</div><br>
 
                         <div class="d-flex justify-content-between">
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.5</span>
@@ -202,12 +224,12 @@
             <!-- Card 2 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal2">
-                    <img src="https://images.pexels.com/photos/4109233/pexels-photo-4109233.jpeg"
-                        class="restaurant-img">
+                    <img src="img_s/Burger Barn.jpg" alt="img-fluid" class="restaurant-img">
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Burger Barn</h5>
                         <p class="text-muted-custom">American, Burgers</p>
+                        <div class="price">$14.00</div><br>
 
                         <div class="d-flex justify-content-between">
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.7</span>
@@ -220,14 +242,14 @@
             <!-- Card 3 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal3">
-                    <img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg"
-                        class="restaurant-img">
+                    <img src="img_s/Sushi Station.jpg" alt="img-fluid" class="restaurant-img">
 
                     <div class="offer-badge">FREE</div>
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Sushi Station</h5>
                         <p class="text-muted-custom">Japanese, Sushi</p>
+                        <div class="price">$44.29</div><br>
 
                         <div class="d-flex justify-content-between">
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.8</span>
@@ -240,13 +262,14 @@
             <!-- Card 4 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal4">
-                    <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" class="restaurant-img">
+                    <img src="img_s/Café Brew House.jpg" alt="img-fluid" class="restaurant-img">
 
                     <div class="offer-badge">20% OFF</div>
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Café Brew House</h5>
                         <p class="text-muted-custom">Café, Beverages</p>
+                        <div class="price">$12.34</div><br>
 
                         <div class="d-flex justify-content-between">
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.6</span>
@@ -259,16 +282,19 @@
             <!-- Card 5 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal5">
-                    <img src="https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg" class="restaurant-img">
+                    <img src="img_s/Tasty Bites.jpg" alt="img-fluid" class="restaurant-img">
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Tasty Bites</h5>
                         <p class="text-muted-custom">Indian, Snacks</p>
+                        <div class="price">$14.99</div><br>
 
                         <div class="d-flex justify-content-between">
+
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.4</span>
                             <span class="text-muted-custom">25–30 min</span>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -276,14 +302,14 @@
             <!-- Card 6 -->
             <div class="col-md-4">
                 <div class="restaurant-card position-relative" data-bs-toggle="modal" data-bs-target="#modal6">
-                    <img src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg"
-                        class="restaurant-img">
+                    <img src="img_s/Fresh Bowl.jpg" alt="img-fluid" class="restaurant-img">
 
                     <div class="offer-badge">30% OFF</div>
 
                     <div class="mt-3">
                         <h5 class="fw-bold">Fresh Bowl</h5>
                         <p class="text-muted-custom">Healthy, Salads</p>
+                        <div class="price">$17.59</div><br>
 
                         <div class="d-flex justify-content-between">
                             <span class="rating"><span class="material-symbols-outlined">star</span> 4.3</span>
