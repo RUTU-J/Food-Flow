@@ -1,28 +1,95 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>FoodFlow - Secure Checkout</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="/css/menu.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <!-- root css -->
+    <link rel="stylesheet" href="/css/root.css" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 
-    </script>
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <!-- Bootstrap 5 CDN -->
+    <!-- Bootstrap  CDN -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Poppins:wght@600;700&amp;display=swap"
         rel="stylesheet" />
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
         rel="stylesheet" />
+
+    <style>
+        body {
+
+            color: #fff;
+            margin: 0;
+            font-family: Poppins, sans-serif;
+            background: #0D0D0F;
+            /* background-dark */
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Header Start -->
+    <header class="navbar">
+        <div class="nav-left">
+            <span class="material-symbols-outlined icon">grid_view</span>
+            <h2 class="logo">FoodFlow</h2>
+        </div>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" onclick="toggleMenu()" id="hamburgerBtn">
+            <span class="material-symbols-outlined">menu</span>
+        </div>
+
+        <div class="nav-right" id="navMenu">
+            <nav class="menu">
+                <a href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    Home
+                </a>
+
+                <a href="restaurant.html">
+                    <span class="material-symbols-outlined">restaurant</span>
+                    Restaurant
+                </a>
+
+                <a href="menu.html">
+                    <span class="material-symbols-outlined">menu_book</span>
+                    Menu
+                </a>
+
+                <a href="order-tracking.html">
+                    <span class="material-symbols-outlined">local_shipping</span>
+                    Order
+                </a>
+
+                <a href="checkout.html">
+                    <span class="material-symbols-outlined">shopping_cart_checkout</span>
+                    Checkout
+                </a>
+            </nav>
+
+            <div class="buttons">
+                <button class="btn-primary">Sign Up</button>
+                <button class="btn-secondary">Login</button>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- menu section start -->
+   
     <script>
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
-                    colors: {
+                    colors : {
                         "primary": "#ff5e1f",
                         "secondary": "#1A1A1D",
                         "background-light": "#0D0D0F",
@@ -79,224 +146,311 @@
             background-repeat: repeat-y;
         }
     </style>
-</head>
+    </head>
 
-<body class="font-display bg-background-dark text-text-soft-white">
-    <div class="relative flex min-h-screen w-full flex-col">
-        <header
-            class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-secondary/50 px-6 sm:px-10 md:px-20 py-4 frosted-glass">
-            <div class="flex items-center gap-4">
-                <div class="size-6 text-primary">
-                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-                        <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
-                            fill="currentColor" fill-rule="evenodd"></path>
-                    </svg>
+    <body class="font-display bg-background-dark text-text-soft-white">
+        <div class="relative flex min-h-screen w-full flex-col">
+            <header
+                class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-secondary/50 px-6 sm:px-10 md:px-20 py-4 frosted-glass">
+                <div class="flex items-center gap-4">
+                    <div class="size-6 text-primary">
+                        <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h1 class="text-text-soft-white text-xl font-bold font-heading leading-tight tracking-tighter">
+                        FoodFlow
+                    </h1>
                 </div>
-                <h1 class="text-text-soft-white text-xl font-bold font-heading leading-tight tracking-tighter">FoodFlow
-                </h1>
-            </div>
-            <div class="flex items-center gap-4">
-                <a class="hidden sm:flex items-center gap-2 text-text-soft-white text-sm font-medium leading-normal hover:text-primary transition-colors"
-                    href="#">
-                    <span class="material-symbols-outlined text-xl">arrow_back</span>
-                    Back to Menu
-                </a>
-                <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
-                    data-alt="User avatar image"
-                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhvfslKObDVDNZ6-bfpn97aAoYwO0mn-VLD9ois8CORIVIt6qqZ6_kSbIPzNpHdXyA6OV_7Qvw0QBXIci-ZR2ZIxEc0UUdpNYPxSbkxB-cpYvfHzO6PLpmFYt7pXpdWq7AVwQ0myAGR5T07h3gl25TPUfc2_FGDX4RLYjMTgR0Ebsb_EH2C1TRFfm0QVdfUwTtg4CDzNdKQUYg6tJkcN5mk7CRa0t4rEWDu9Mm5mfjA-rkacwxuE2GH7rjWsbtzqCdFZs9HmQGnhHJ");'>
+                <div class="flex items-center gap-4">
+                    <a class="hidden sm:flex items-center gap-2 text-text-soft-white text-sm font-medium leading-normal hover:text-primary transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">arrow_back</span>
+                        Back to Menu
+                    </a>
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                        data-alt="User avatar image"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhvfslKObDVDNZ6-bfpn97aAoYwO0mn-VLD9ois8CORIVIt6qqZ6_kSbIPzNpHdXyA6OV_7Qvw0QBXIci-ZR2ZIxEc0UUdpNYPxSbkxB-cpYvfHzO6PLpmFYt7pXpdWq7AVwQ0myAGR5T07h3gl25TPUfc2_FGDX4RLYjMTgR0Ebsb_EH2C1TRFfm0QVdfUwTtg4CDzNdKQUYg6tJkcN5mk7CRa0t4rEWDu9Mm5mfjA-rkacwxuE2GH7rjWsbtzqCdFZs9HmQGnhHJ");'>
+                    </div>
                 </div>
-            </div>
-        </header>
-        <main class="flex-grow container mx-auto px-4 sm:px-6 py-10 lg:py-16">
-            <div class="flex flex-wrap justify-between gap-4 mb-10">
-                <p
-                    class="text-text-soft-white text-4xl lg:text-5xl font-black font-heading leading-tight tracking-tighter">
-                    Secure Checkout</p>
-            </div>
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-8">
-                <div class="lg:col-span-2 flex flex-col gap-12">
-                    <!-- Delivery Details  -->
-                    <div class="relative frosted-glass rounded-lg p-6 md:p-8">
-                        <div class="stitch-connector"></div>
-                        <h2
-                            class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
-                            Delivery Details</h2>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                            <label class="flex flex-col">
-                                <p class="text-text-gray text-sm font-medium leading-normal pb-2">Contact Name</p>
-                                <input
-                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
-                                    placeholder="Jane Doe" value="" />
-                            </label>
-                            <label class="flex flex-col">
-                                <p class="text-text-gray text-sm font-medium leading-normal pb-2">Phone Number</p>
-                                <input
-                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
-                                    placeholder="+1 (555) 123-4567" value="" />
-                            </label>
-                        </div>
-                        <div class="flex flex-col gap-3 mt-6">
-                            <label
-                                class="flex items-center gap-4 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
-                                <input checked=""
-                                    class="form-radio h-5 w-5 border-2 border-secondary bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-1 focus:ring-primary focus:ring-offset-2 focus:ring-offset-secondary"
-                                    name="delivery_option" type="radio" />
-                                <div class="flex grow flex-col">
-                                    <p class="text-text-soft-white text-sm font-medium leading-normal">Standard Delivery
+            </header>
+            <main class="flex-grow container mx-auto px-4 sm:px-6 py-10 lg:py-16">
+                <div class="flex flex-wrap justify-between gap-4 mb-10">
+                    <p
+                        class="text-text-soft-white text-4xl lg:text-5xl font-black font-heading leading-tight tracking-tighter">
+                        Secure Checkout</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-8">
+                    <div class="lg:col-span-2 flex flex-col gap-12">
+                        <!-- Delivery Details  -->
+                        <div class="relative frosted-glass rounded-lg p-6 md:p-8">
+                            <div class="stitch-connector"></div>
+                            <h2
+                                class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
+                                Delivery Details</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <label class="flex flex-col">
+                                    <p class="text-text-gray text-sm font-medium leading-normal pb-2">Contact Name
                                     </p>
-                                    <p class="text-text-gray text-sm font-normal leading-normal">Driver will hand the
-                                        order to you</p>
-                                </div>
-                            </label>
-                            <label
-                                class="flex items-center gap-4 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
-                                <input
-                                    class="form-radio h-5 w-5 border-2 border-secondary bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-1 focus:ring-primary focus:ring-offset-2 focus:ring-offset-secondary"
-                                    name="delivery_option" type="radio" />
-                                <div class="flex grow flex-col">
-                                    <p class="text-text-soft-white text-sm font-medium leading-normal">Contactless
-                                        Delivery</p>
-                                    <p class="text-text-gray text-sm font-normal leading-normal">Driver will leave the
-                                        order at your door</p>
-                                </div>
-                            </label>
-                        </div>
-                    </div>
-                    <!-- Shipping Address  -->
-                    <div class="relative frosted-glass rounded-lg p-6 md:p-8">
-                        <div class="stitch-connector"></div>
-                        <h2
-                            class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
-                            Shipping Address</h2>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div
-                                class="relative flex flex-col gap-2 rounded-DEFAULT border-2 border-solid border-primary p-4 cursor-pointer shadow-glow-primary">
-                                <p class="font-bold text-text-soft-white">Home</p>
-                                <p class="text-text-gray text-sm">123 Futura Ave, Neo-City, 98765</p>
-                                <div
-                                    class="absolute top-3 right-3 size-5 rounded-full bg-primary flex items-center justify-center">
-                                    <span class="material-symbols-outlined text-sm text-background-dark">check</span>
-                                </div>
-                            </div>
-                            <div
-                                class="flex flex-col gap-2 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
-                                <p class="font-bold text-text-soft-white">Work</p>
-                                <p class="text-text-gray text-sm">456 Tech Park, Cyber District, 98765</p>
-                            </div>
-                            <div
-                                class="flex flex-col items-center justify-center gap-2 rounded-DEFAULT border border-dashed border-secondary p-4 cursor-pointer hover:border-primary hover:text-primary transition-colors text-text-gray">
-                                <span class="material-symbols-outlined text-3xl">add_circle</span>
-                                <p class="font-medium text-sm">Add New Address</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Payment Method  -->
-                    <div class="frosted-glass rounded-lg p-6 md:p-8">
-                        <h2
-                            class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
-                            Payment Method</h2>
-                        <div class="flex flex-col gap-6">
-                            <div class="flex border-b border-secondary">
-                                <button
-                                    class="px-4 py-3 text-sm font-semibold border-b-2 border-primary text-primary">Credit/Debit
-                                    Card</button>
-                                <button
-                                    class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">UPI</button>
-                                <button
-                                    class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">Net
-                                    Banking</button>
-                            </div>
-                            <div class="grid grid-cols-1 gap-6">
-                                <label class="flex flex-col">
-                                    <p class="text-text-gray text-sm font-medium leading-normal pb-2">Card Number</p>
-                                    <input
-                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
-                                        placeholder="0000 0000 0000 0000" value="" />
-                                </label>
-                                <div class="grid grid-cols-2 gap-6">
-                                    <label class="flex flex-col">
-                                        <p class="text-text-gray text-sm font-medium leading-normal pb-2">Expiry Date
-                                        </p>
-                                        <input
-                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
-                                            placeholder="MM / YY" value="" />
-                                    </label>
-                                    <label class="flex flex-col">
-                                        <p class="text-text-gray text-sm font-medium leading-normal pb-2">CVV</p>
-                                        <input
-                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
-                                            placeholder="***" value="" />
-                                    </label>
-                                </div>
-                                <label class="flex flex-col">
-                                    <p class="text-text-gray text-sm font-medium leading-normal pb-2">Name on Card</p>
                                     <input
                                         class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
                                         placeholder="Jane Doe" value="" />
                                 </label>
+                                <label class="flex flex-col">
+                                    <p class="text-text-gray text-sm font-medium leading-normal pb-2">Phone Number
+                                    </p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
+                                        placeholder="+1 (555) 123-4567" value="" />
+                                </label>
+                            </div>
+                            <div class="flex flex-col gap-3 mt-6">
+                                <label
+                                    class="flex items-center gap-4 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
+                                    <input checked=""
+                                        class="form-radio h-5 w-5 border-2 border-secondary bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-1 focus:ring-primary focus:ring-offset-2 focus:ring-offset-secondary"
+                                        name="delivery_option" type="radio" />
+                                    <div class="flex grow flex-col">
+                                        <p class="text-text-soft-white text-sm font-medium leading-normal">Standard
+                                            Delivery
+                                        </p>
+                                        <p class="text-text-gray text-sm font-normal leading-normal">Driver will
+                                            hand the
+                                            order to you</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="flex items-center gap-4 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
+                                    <input
+                                        class="form-radio h-5 w-5 border-2 border-secondary bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-1 focus:ring-primary focus:ring-offset-2 focus:ring-offset-secondary"
+                                        name="delivery_option" type="radio" />
+                                    <div class="flex grow flex-col">
+                                        <p class="text-text-soft-white text-sm font-medium leading-normal">
+                                            Contactless
+                                            Delivery</p>
+                                        <p class="text-text-gray text-sm font-normal leading-normal">Driver will
+                                            leave the
+                                            order at your door</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- Shipping Address  -->
+                        <div class="relative frosted-glass rounded-lg p-6 md:p-8">
+                            <div class="stitch-connector"></div>
+                            <h2
+                                class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
+                                Shipping Address</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div
+                                    class="relative flex flex-col gap-2 rounded-DEFAULT border-2 border-solid border-primary p-4 cursor-pointer shadow-glow-primary">
+                                    <p class="font-bold text-text-soft-white">Home</p>
+                                    <p class="text-text-gray text-sm">123 Futura Ave, Neo-City, 98765</p>
+                                    <div
+                                        class="absolute top-3 right-3 size-5 rounded-full bg-primary flex items-center justify-center">
+                                        <span
+                                            class="material-symbols-outlined text-sm text-background-dark">check</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-2 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
+                                    <p class="font-bold text-text-soft-white">Work</p>
+                                    <p class="text-text-gray text-sm">456 Tech Park, Cyber District, 98765</p>
+                                </div>
+                                <div
+                                    class="flex flex-col items-center justify-center gap-2 rounded-DEFAULT border border-dashed border-secondary p-4 cursor-pointer hover:border-primary hover:text-primary transition-colors text-text-gray">
+                                    <span class="material-symbols-outlined text-3xl">add_circle</span>
+                                    <p class="font-medium text-sm">Add New Address</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Payment Method  -->
+                        <div class="frosted-glass rounded-lg p-6 md:p-8">
+                            <h2
+                                class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
+                                Payment Method</h2>
+                            <div class="flex flex-col gap-6">
+                                <div class="flex border-b border-secondary">
+                                    <button
+                                        class="px-4 py-3 text-sm font-semibold border-b-2 border-primary text-primary">Credit/Debit
+                                        Card</button>
+                                    <button
+                                        class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">UPI</button>
+                                    <button
+                                        class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">Net
+                                        Banking</button>
+                                </div>
+                                <div class="grid grid-cols-1 gap-6">
+                                    <label class="flex flex-col">
+                                        <p class="text-text-gray text-sm font-medium leading-normal pb-2">Card
+                                            Number</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
+                                            placeholder="0000 0000 0000 0000" value="" />
+                                    </label>
+                                    <div class="grid grid-cols-2 gap-6">
+                                        <label class="flex flex-col">
+                                            <p class="text-text-gray text-sm font-medium leading-normal pb-2">Expiry
+                                                Date
+                                            </p>
+                                            <input
+                                                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
+                                                placeholder="MM / YY" value="" />
+                                        </label>
+                                        <label class="flex flex-col">
+                                            <p class="text-text-gray text-sm font-medium leading-normal pb-2">CVV
+                                            </p>
+                                            <input
+                                                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
+                                                placeholder="***" value="" />
+                                        </label>
+                                    </div>
+                                    <label class="flex flex-col">
+                                        <p class="text-text-gray text-sm font-medium leading-normal pb-2">Name on
+                                            Card</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-soft-white focus:outline-none focus:ring-2 focus:ring-primary/50 border border-secondary bg-secondary/80 focus:border-primary/50 h-12 placeholder:text-text-gray/70 p-3 text-base font-normal leading-normal"
+                                            placeholder="Jane Doe" value="" />
+                                    </label>
+                                </div>
                             </div>
                         </div>
                     </div>
+                    <!-- Order  -->
+                    <div class="lg:col-span-1">
+                        <div class="frosted-glass rounded-lg p-6 lg:sticky lg:top-28">
+                            <h3
+                                class="text-text-soft-white text-xl font-bold font-heading leading-tight tracking-tight mb-6">
+                                Order Summary</h3>
+                            <div class="flex flex-col gap-4 border-b border-secondary pb-4">
+                                <div class="flex justify-between items-center gap-4">
+                                    <div class="flex items-center gap-3">
+                                        <img class="size-12 rounded-DEFAULT object-cover" data-alt="Cyberpunk Burger"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6z9k5oTLMXXwf8eHLSLQtG1maA-TQd0nRani0XNGAckiD0Co8HfCXvGYvDqGVBDcPFEBE1jlYys4325VkPC3bzHM7kodb66aW6C7sHzfzizipWyiBHq077K-5F4GoCWBS00aEJEvfIPtQbiwRpYEARm1AhCE8pYbARCsqp3-h3lGuAJNJFnhjhkkYetetAilyr6KoOslzVMimo2zfG_n9uFcgQBU_g6wq72wRu8A4nQYa85d3jSAEONKbM7dXnTxOZL9M5aRfE93t" />
+                                        <div>
+                                            <p class="font-medium text-text-soft-white">Cyberpunk Burger</p>
+                                            <p class="text-sm text-text-gray">x 1</p>
+                                        </div>
+                                    </div>
+                                    <p class="font-medium text-text-soft-white">$15.00</p>
+                                </div>
+                                <div class="flex justify-between items-center gap-4">
+                                    <div class="flex items-center gap-3">
+                                        <img class="size-12 rounded-DEFAULT object-cover" data-alt="Galactic Fries"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLxO7_1lAfFzxmMbVFw_8PVH0GeLDjRATp2t3WN33mHmQ4kSZ0LyVVVpTrK6N6lJQN0JQg5KCl8JhuXlRUBsQvnOQoeWOaF1jNQVoUwYrX_rDIGMqt1cqgFZJa8WU-B-PgSSG8bmC33JTSo2qx31oXN8SD_fwN694SbfvGllX6E-TscMYmiSuMfaFwXkHArckqANkkwmbl2KBDReOotosLsFus7BVF0SBNtJpJMuM62i6WQbM3uPssWiAzuFiFFmyIWNyceGq8V5OY" />
+                                        <div>
+                                            <p class="font-medium text-text-soft-white">Galactic Fries</p>
+                                            <p class="text-sm text-text-gray">x 1</p>
+                                        </div>
+                                    </div>
+                                    <p class="font-medium text-text-soft-white">$5.50</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 py-4 border-b border-secondary">
+                                <div class="flex justify-between text-sm">
+                                    <p class="text-text-gray">Subtotal</p>
+                                    <p class="text-text-soft-white font-medium">$20.50</p>
+                                </div>
+                                <div class="flex justify-between text-sm">
+                                    <p class="text-text-gray">Delivery Fee</p>
+                                    <p class="text-text-soft-white font-medium">$2.00</p>
+                                </div>
+                                <div class="flex justify-between text-sm">
+                                    <p class="text-text-gray">Taxes &amp; Charges</p>
+                                    <p class="text-text-soft-white font-medium">$3.10</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between font-bold py-4">
+                                <p class="text-text-soft-white text-lg">Grand Total</p>
+                                <p class="text-primary text-lg">$25.60</p>
+                            </div>
+                            <button
+                                class="flex w-full items-center justify-center rounded-full h-14 bg-primary text-background-dark text-base font-bold leading-normal tracking-wide hover:brightness-110 transition-all duration-300">Place
+                                Order</button>
+                        </div>
+                    </div>
                 </div>
-                <!-- Order  -->
-                <div class="lg:col-span-1">
-                    <div class="frosted-glass rounded-lg p-6 lg:sticky lg:top-28">
-                        <h3
-                            class="text-text-soft-white text-xl font-bold font-heading leading-tight tracking-tight mb-6">
-                            Order Summary</h3>
-                        <div class="flex flex-col gap-4 border-b border-secondary pb-4">
-                            <div class="flex justify-between items-center gap-4">
-                                <div class="flex items-center gap-3">
-                                    <img class="size-12 rounded-DEFAULT object-cover" data-alt="Cyberpunk Burger"
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6z9k5oTLMXXwf8eHLSLQtG1maA-TQd0nRani0XNGAckiD0Co8HfCXvGYvDqGVBDcPFEBE1jlYys4325VkPC3bzHM7kodb66aW6C7sHzfzizipWyiBHq077K-5F4GoCWBS00aEJEvfIPtQbiwRpYEARm1AhCE8pYbARCsqp3-h3lGuAJNJFnhjhkkYetetAilyr6KoOslzVMimo2zfG_n9uFcgQBU_g6wq72wRu8A4nQYa85d3jSAEONKbM7dXnTxOZL9M5aRfE93t" />
-                                    <div>
-                                        <p class="font-medium text-text-soft-white">Cyberpunk Burger</p>
-                                        <p class="text-sm text-text-gray">x 1</p>
-                                    </div>
-                                </div>
-                                <p class="font-medium text-text-soft-white">$15.00</p>
-                            </div>
-                            <div class="flex justify-between items-center gap-4">
-                                <div class="flex items-center gap-3">
-                                    <img class="size-12 rounded-DEFAULT object-cover" data-alt="Galactic Fries"
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLxO7_1lAfFzxmMbVFw_8PVH0GeLDjRATp2t3WN33mHmQ4kSZ0LyVVVpTrK6N6lJQN0JQg5KCl8JhuXlRUBsQvnOQoeWOaF1jNQVoUwYrX_rDIGMqt1cqgFZJa8WU-B-PgSSG8bmC33JTSo2qx31oXN8SD_fwN694SbfvGllX6E-TscMYmiSuMfaFwXkHArckqANkkwmbl2KBDReOotosLsFus7BVF0SBNtJpJMuM62i6WQbM3uPssWiAzuFiFFmyIWNyceGq8V5OY" />
-                                    <div>
-                                        <p class="font-medium text-text-soft-white">Galactic Fries</p>
-                                        <p class="text-sm text-text-gray">x 1</p>
-                                    </div>
-                                </div>
-                                <p class="font-medium text-text-soft-white">$5.50</p>
-                            </div>
+            </main>
+        </div>
+    </body>
+
+    <!-- footer -->
+    <footer class="footer-section">
+        <div class="footer-box">
+            <div class="footer-highlight">
+                <div class="footer-highlight-inner"></div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-left">
+                    <h3>Stay in the Loop</h3>
+                    <p>
+                        Get the latest updates, exclusive deals, and culinary inspirations
+                        delivered straight to your inbox.
+                    </p>
+
+                    <form class="footer-form">
+                        <div class="footer-input-box">
+                            <span class="material-symbols-outlined footer-mail">mail</span>
+                            <input type="email" placeholder="your.email@example.com" />
                         </div>
-                        <div class="flex flex-col gap-3 py-4 border-b border-secondary">
-                            <div class="flex justify-between text-sm">
-                                <p class="text-text-gray">Subtotal</p>
-                                <p class="text-text-soft-white font-medium">$20.50</p>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <p class="text-text-gray">Delivery Fee</p>
-                                <p class="text-text-soft-white font-medium">$2.00</p>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <p class="text-text-gray">Taxes &amp; Charges</p>
-                                <p class="text-text-soft-white font-medium">$3.10</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center justify-between font-bold py-4">
-                            <p class="text-text-soft-white text-lg">Grand Total</p>
-                            <p class="text-primary text-lg">$25.60</p>
-                        </div>
-                        <button
-                            class="flex w-full items-center justify-center rounded-full h-14 bg-primary text-background-dark text-base font-bold leading-normal tracking-wide hover:brightness-110 transition-all duration-300">Place
-                            Order</button>
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+
+                <div class="footer-links">
+                    <div>
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    <div>
+                        <h4>Support</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Help & FAQ</a>
+                    </div>
+                    <div>
+                        <h4>Platform</h4>
+                        <a href="#">Partner with Us</a>
+                        <a href="#">For Restaurants</a>
                     </div>
                 </div>
             </div>
-        </main>
-    </div>
-</body>
+            <div class="footer-bottom">
+                <p>© 2024 FoodFlow. All Rights Reserved.</p>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+                <div class="social-icons">
+                    <!-- Instagram -->
+                    <a href="#" aria-label="Instagram">
+                        <div class="icon-box">
+                            <span class="material-symbols-outlined icon-svg">camera</span>
+                        </div>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="#" aria-label="Facebook">
+                        <div class="icon-box">
+                            <span class="material-symbols-outlined icon-svg">thumb_up</span>
+                        </div>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="#" aria-label="LinkedIn">
+                        <div class="icon-box">
+                            <span class="material-symbols-outlined icon-svg">work</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Footer End -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </html>
