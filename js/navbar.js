@@ -36,3 +36,8 @@ window.addEventListener('scroll', () => {
 
     lastScroll = currentScroll;
 });
+
+
+// function toggletheme() {
+//     document.body.classList.toggle('dark-mode')
+// }
