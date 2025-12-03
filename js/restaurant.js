@@ -1,26 +1,52 @@
-<script>
-    function filterItems(category) {
+// 🔘 HAMBURGER MENU TOGGLE
+function toggleMenu() {
+    const navMenu = document.getElementById("navMenu");
+    const hamburgerBtn = document.getElementById("hamburgerBtn");
 
-        // Remove active class from all buttons
-        document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
-        event.target.classList.add("active");
+    navMenu.classList.toggle("active");
+    hamburgerBtn.classList.toggle("open");
+}
 
-        // Get all cards
-        let cards = document.querySelectorAll('[data-category]');
 
-        // Show all cards
-        if (category === "all") {
-            cards.forEach(card => card.classList.remove('d-none'));
-            return;
-        }
 
-        // Filter logic
-        cards.forEach(card => {
-            if (card.getAttribute("data-category") === category) {
-                card.classList.remove("d-none");   // show card
-            } else {
-                card.classList.add("d-none");      // hide card
-            }
-        });
+// 🔍 FILTER ITEMS
+function filterItems(category) {
+
+    // highlight active button
+    document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
+
+    // add active to clicked button
+    event.target.classList.add("active");
+
+    // get all cards
+    let cards = document.querySelectorAll("[data-category]");
+
+    // show all
+    if (category === "all") {
+        cards.forEach(card => card.classList.remove("d-none"));
+        return;
     }
-</script>
+
+    // category filter
+    cards.forEach(card => {
+        if (card.getAttribute("data-category") === category) {
+            card.classList.remove("d-none");
+        } else {
+            card.classList.add("d-none");
+        }
+    });
+}
+
+
+
+// 🔽 CLOSE MENU WHEN CLICK OUTSIDE
+document.addEventListener("click", function (event) {
+    const navMenu = document.getElementById("navMenu");
+    const hamburgerBtn = document.getElementById("hamburgerBtn");
+
+    if (!navMenu.contains(event.target) && !hamburgerBtn.contains(event.target)) {
+        navMenu.classList.remove("active");
+        hamburgerBtn.classList.remove("open");
+    }
+});
+
