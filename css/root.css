@@ -10,11 +10,7 @@ body {
     background: #0D0D0F; /* background-dark */
 }
 
-/* .dark-mode {
-    background-color: #002455;
-    color: white;
-    transition: 0.5s;
-} */
+
 
 body, button, p, h1, h2, h3, h4, h5, h6 {
     font-family: "Poppins", sans-serif !important;
