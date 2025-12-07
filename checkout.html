@@ -11,7 +11,7 @@
     <!-- root css -->
     <link rel="stylesheet" href="/css/root.css" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-        <script src="/js/navbar.js"></script>
+    <script src="/js/navbar.js"></script>
 
     <!-- Bootstrap  CDN -->
     <link
@@ -98,6 +98,8 @@
                         "accent-yellow": "#FFC736",
                         "text-soft-white": "#F1F1F1",
                         "text-gray": "#9A9A9A",
+
+
                     },
                     fontFamily: {
                         "display": ["Inter", "sans-serif"],
@@ -225,16 +227,12 @@
                             <h2
                                 class="text-text-soft-white text-[22px] font-bold font-heading leading-tight tracking-tight mb-6">
                                 Shipping Address</h2>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 ">
                                 <div
-                                    class="relative flex flex-col gap-2 rounded-DEFAULT border-2 border-solid border-primary p-4 cursor-pointer shadow-glow-primary">
-                                    <p class="font-bold text-text-soft-white">Home</p>
-                                    <p class="text-text-gray text-sm">123 Futura Ave, Neo-City, 98765</p>
-                                    <div
-                                        class="absolute top-3 right-3 size-5 rounded-full bg-primary flex items-center justify-center">
-                                        <span
-                                            class="material-symbols-outlined text-sm text-background-dark">check</span>
-                                    </div>
+                                    class="relative flex flex-col gap-2 rounded-DEFAULT border-2 border-solid border-dashed p-4 cursor-pointer shadow-glow-primary">
+                                    <p class="glow-primary">Home</p>
+                                    <p class="text-text-gray text-sm font-medium leading-normal pb-2">123 Futura Ave, Neo-City, 98765</p>
+                                    
                                 </div>
                                 <div
                                     class="flex flex-col gap-2 rounded-DEFAULT border border-solid border-secondary p-4 cursor-pointer hover:border-primary/50 transition-colors">
@@ -256,7 +254,7 @@
                             <div class="flex flex-col gap-6">
                                 <div class="flex border-b border-secondary">
                                     <button
-                                        class="px-4 py-3 text-sm font-semibold border-b-2 border-primary text-primary">Credit/Debit
+                                        class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">Credit/Debit
                                         Card</button>
                                     <button
                                         class="px-4 py-3 text-sm font-medium text-text-gray hover:text-text-soft-white">UPI</button>
@@ -345,12 +343,10 @@
                                 </div>
                             </div>
                             <div class="flex items-center justify-between font-bold py-4">
-                                <p class="text-text-soft-white text-lg">Grand Total</p>
-                                <p class="text-primary text-lg">$25.60</p>
+                                <p class="leading-normal">Grand Total</p>
+                                <p class="leading-normal">$25.60</p>
                             </div>
-                            <button
-                                class="flex w-full items-center justify-center rounded-full h-14 bg-primary text-background-dark text-base font-bold leading-normal tracking-wide hover:brightness-110 transition-all duration-300">Place
-                                Order</button>
+                            <button class="btn-primary">Place order</button>
                         </div>
                     </div>
                 </div>
@@ -437,3 +433,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </html>
+
+
+
+
+
+
