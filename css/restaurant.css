@@ -36,15 +36,17 @@
   /* RESTAURANT CARD HOVER */
   .restaurant-card {
       background: #1a1a1a;
+      object-fit: cover;
       border: 1px solid orange;
       border-radius: 16px;
       padding: 12px;
       transition: all 0.35s ease;
+      
 
   }
 
   .restaurant-card:hover {
-      object-fit: cover;
+      
       box-shadow: 0 8px 25px rgba(255, 94, 31, 0.28);
       transform: translateY(-8px) scale(1.03);
   }
