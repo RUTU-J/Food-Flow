@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
     <title>Food Menu</title>
     <link rel="stylesheet" href="/css/menu.css" />
     <link rel="stylesheet" href="/css/navbar.css" />
@@ -11,9 +12,14 @@
     <!-- root css -->
     <link rel="stylesheet" href="/css/root.css" />
     <script src="/js/navbar.js"></script>
+    
+
 
     <!-- Bootstrap  CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+ 
 
     <style>
         body {
@@ -96,10 +102,11 @@
 
                 <!-- Tags -->
                 <div class="d-flex justify-content-center gap-3 mb-5">
-                    <button class="btn btn-warning tag-btn">🍕 Pizza</button>
-                    <button class="btn btn-outline-light tag-btn">🍔 Burger</button>
-                    <button class="btn btn-outline-light tag-btn">🍛 Biryani</button>
-                    <button class="btn btn-outline-light tag-btn">🍰 Desserts</button>
+                    <button class="btn btn-warning tag-btn" onclick="filterMenu('pizza')">🍕 Pizza</button>
+                    <button class="btn btn-outline-light tag-btn" onclick="filterMenu('burger')">🍔 Burger</button>
+                    <button class="btn btn-outline-light tag-btn" onclick="filterMenu('biryani')">🍛 Biryani</button>
+                    <button class="btn btn-outline-light tag-btn" onclick="filterMenu('desserts')">🍰 Desserts</button>
+                    <button class="btn btn-success tag-btn" onclick="filterMenu('all')">Show All</button>
                 </div>
         </section>
 
@@ -111,10 +118,13 @@
             <div class="container ">
                 <div class="row g-4">
 
+                    <!-- PIZZA -->
+
                     <!-- ===== CARD 1 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal1">
-                            <img src="images/Spicy Pepperoni Pizza.jpg" alt="">
+                    <div class="col-md-3 food-card ">
+                        <div class="  food-item  " data-category="pizza">
+                            <img src="images/pizza1.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#pizza1Modal">
                             <div class="p-3">
                                 <h5>Spicy Pepperoni Pizza</h5>
                                 <p class="text-secondary small">Classic pizza with spicy pepperoni.</p>
@@ -123,341 +133,1104 @@
                         </div>
                     </div>
 
-                    <!-- Modal 1 -->
-                    <div class="modal fade" id="modal1" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Spicy Pepperoni Pizza.jpg" class="modal-img">
-                                    <h4 class="mt-3">Spicy Pepperoni Pizza</h4>
-                                    <p>Classic pizza topped with spicy pepperoni and premium cheese.
-                                        Spicy pepperoni pizza originated in the United States in the early 1900s when
-                                        Italian-American immigrants created pepperoni sausage, a milder, smokier version
-                                        of
-                                        Italian salamis. It became a popular pizza topping in the United States, with
-                                        one of the
-                                        first known pepperoni pizzas emerging in a Connecticut pizzeria in the 1950s
-                                        before the
-                                        trend spread nationwide. The name "pepperoni" comes from the Italian word for
-                                        "bell
-                                        peppers," but in America, it came to describe the spicy, cured sausage.
-                                    </p>
-                                    <h5 class="text-warning">$14.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
                     <!-- ===== CARD 2 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal2">
-                            <img src="images/Classic Cheeseburger.jpg" alt="">
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="pizza">
+                            <img src="images/pizza2.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#pizza2Modal">
                             <div class="p-3">
-                                <h5>Classic Cheeseburger</h5>
-                                <p class="text-secondary small">Juicy beef patty with cheddar cheese.</p>
-                                <div class="price">$12.50</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Modal 2 -->
-                    <div class="modal fade" id="modal2" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Classic Cheeseburger.jpg" class="modal-img">
-                                    <h4 class="mt-3">Classic Cheeseburger</h4>
-                                    <p>Delicious beef burger with melted cheese and fresh veggies.
-                                        The classic cheeseburger's origin is debated, with the most popular story
-                                        crediting
-                                        Lionel Sternberger for adding cheese to a hamburger in 1924 at his father's
-                                        sandwich
-                                        shop in Pasadena, California. Other competing claims include the 1928 menu at
-                                        O'Dell's
-                                        in Los Angeles and Kaelin's Restaurant in Louisville, Kentucky, which claims
-                                        invention
-                                        in 1934. Louis Ballast of the Humpty Dumpty Drive-In in Denver, Colorado, is
-                                        credited
-                                        with trademarking the name "cheeseburger" in 1935.
-                                    </p>
-                                    <h5 class="text-warning">$12.50</h5>
-                                </div>
+                                <h5> Roman Pizza.</h5>
+                                <p class="text-secondary small">Extra cheese topping.</p>
+                                <div class="price">$12.43</div>
                             </div>
                         </div>
                     </div>
 
                     <!-- ===== CARD 3 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal3">
-                            <img src="images/Hyderabadi Biryani.jpg" alt="">
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="pizza">
+                            <img src="images/pizza3.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#pizza3Modal">
                             <div class="p-3">
-                                <h5>Hyderabadi Biryani</h5>
-                                <p class="text-secondary small">Aromatic basmati rice & chicken.</p>
-                                <div class="price">$15.00</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Modal 3 -->
-                    <div class="modal fade" id="modal3" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Hyderabadi Biryani.jpg" class="modal-img">
-                                    <h4 class="mt-3">Hyderabadi Biryani</h4>
-                                    <p>Authentic biryani cooked with spices, saffron, and tender chicken.
-                                        Hyderabadi biryani originated in the royal kitchens of the Nizams of Hyderabad
-                                        in the
-                                        18th century, blending Persian, Mughlai, and local Telugu culinary influences.
-                                        This rich
-                                        and fragrant dish was developed through experimentation, with the dum
-                                        method—slow-cooking in a sealed pot—becoming a signature technique. Over time,
-                                        the dish
-                                        spread throughout the region, incorporating local ingredients and techniques,
-                                        and has
-                                        since become a symbol of Hyderabad's rich cultural heritage.
-                                    </p>
-                                    <h5 class="text-warning">$15.00</h5>
-                                </div>
+                                <h5>Spicy Milan-style Pizza.</h5>
+                                <p class="text-secondary small">Loaded with veggies.</p>
+                                <div class="price">$14.76</div>
                             </div>
                         </div>
                     </div>
 
                     <!-- ===== CARD 4 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal4">
-                            <img src="images/Chocolate Lava Cake.jpg" alt="">
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="pizza">
+                            <img src="images/pizza4.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#pizza4Modal">
                             <div class="p-3">
-                                <h5>Chocolate Lava Cake</h5>
-                                <p class="text-secondary small">Warm cake with molten center.</p>
-                                <div class="price">$7.99</div>
+                                <h5>Cuban Pizza.</h5>
+                                <p class="text-secondary small">Cheesy crust delight.</p>
+                                <div class="price">$10.99</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Modal 4 -->
-                    <div class="modal fade" id="modal4" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Chocolate Lava Cake.jpg" class="modal-img">
-                                    <h4 class="mt-3">Chocolate Lava Cake</h4>
-                                    <p>Hot chocolate cake filled with creamy molten chocolate.
-                                        The history of the chocolate lava cake is debated, with two main origin stories:
-                                        French
-                                        chef Michel Bras who invented the cake in 1981, and American-based chef
-                                        Jean-Georges
-                                        Vongerichten who claimed to have created it in 1987 through a happy accident.
-                                        Bras's
-                                        version is a two-part dessert with a frozen ganache core, while Vongerichten's
-                                        was a
-                                        simpler chocolate cake batter that was accidentally underbaked, resulting in a
-                                        molten
-                                        center. Vongerichten's version, which was intentionally reproduced and
-                                        popularized,
-                                        became more common in the United States in the 1990s.
-                                    </p>
-                                    <h5 class="text-warning">$7.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- ===== CARD 5 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal5">
-                            <img src="images/Vegan Supreme Pizza.jpg" alt="">
+
+                    <!-- BURGER -->
+                    <!-- ===== CARD 1 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="burger">
+                            <img src="images/burger1.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#burger1Modal">
                             <div class="p-3">
-                                <h5>Vegan Supreme Pizza</h5>
-                                <p class="text-secondary small">Loaded with veggies & vegan cheese.</p>
-                                <div class="price">$16.50</div>
+                                <h5>Cheesy burger.</h5>
+                                <p class="text-secondary small">Cheesy crust delight.</p>
+                                <div class="price">$10.99</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Modal 5 -->
-                    <div class="modal fade" id="modal5" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Vegan Supreme Pizza.jpg" class="modal-img">
-                                    <h4 class="mt-3">Vegan Supreme Pizza</h4>
-                                    <p>Healthy pizza with fresh vegetables and dairy-free cheese.
-                                        The term "vegan supreme pizza" is a modern invention that combines the history
-                                        of
-                                        "supreme" and "vegan" pizzas. The original "supreme" pizza, a US creation in the
-                                        1970s,
-                                        was a loaded meat and vegetable pizza, while the vegan version adapts this by
-                                        using
-                                        plant-based meat substitutes and dairy-free cheese. Vegan supreme pizzas began
-                                        appearing
-                                        as a response to growing demand for plant-based options, with chains like
-                                        Domino's
-                                        testing them in locations like the UK in 2018. The term "vegan supreme pizza" is
-                                        a
-                                        modern invention that combines the history of "supreme" and "vegan" pizzas. The
-                                        original
-                                        "supreme" pizza, a US creation in the 1970s, was a loaded meat and vegetable
-                                        pizza,
-                                        while the vegan version adapts this by using plant-based meat substitutes and
-                                        dairy-free
-                                        cheese. Vegan supreme pizzas began appearing as a response to growing demand for
-                                        plant-based options, with chains like Domino's testing them in locations like
-                                        the UK in
-                                        2018.
-                                    </p>
-                                    <h5 class="text-warning">$16.50</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- ===== CARD 6 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal6">
-                            <img src="images/Double Bacon Burger.jpg" alt="">
+                    <!-- ===== CARD 2 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="burger">
+                            <img src="images/burger2.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#burger2Modal">
                             <div class="p-3">
-                                <h5>Double Bacon Burger</h5>
-                                <p class="text-secondary small">Two beef patties & crispy bacon.</p>
-                                <div class="price">$14.00</div>
+                                <h5>Beef burger.</h5>
+                                <p class="text-secondary small">Classic veg burger.</p>
+                                <div class="price">$19.42</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Modal 6 -->
-                    <div class="modal fade" id="modal6" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Double Bacon Burger.jpg" class="modal-img">
-                                    <h4 class="mt-3">Double Bacon Burger</h4>
-                                    <p>Double beef patties, grilled bacon, cheese & sauces.
-                                        The "Double Bacon Burger" as a specific item does not have a single, universally
-                                        agreed-upon origin, but its components have a history of development. The double
-                                        cheeseburger was offered by McDonald's as early as 1936 and became a regular
-                                        menu item
-                                        in 1965. The first known bacon cheeseburger was developed around 1963 by an A&W
-                                        franchisee, but an earlier example exists from 1941. Wendy's popularized a
-                                        version
-                                        called the "Bacon Deluxe" in the 2000s. The "Double Bacon Burger" as a specific
-                                        item
-                                        does not have a single, universally agreed-upon origin, but its components have
-                                        a
-                                        history of development. The double cheeseburger was offered by McDonald's as
-                                        early as
-                                        1936 and became a regular menu item in 1965. The first known bacon cheeseburger
-                                        was
-                                        developed around 1963 by an A&W franchisee, but an earlier example exists from
-                                        1941.
-                                        Wendy's popularized a version called the "Bacon Deluxe" in the 2000s.
-                                    </p>
-                                    <h5 class="text-warning">$14.00</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- ===== CARD 7 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal7">
-                            <img src="images/Greek Salad.jpg" alt="">
+                    <!-- ===== CARD 3 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="burger">
+                            <img src="images/burger3.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#burger3Modal">
                             <div class="p-3">
-                                <h5>Greek Salad</h5>
-                                <p class="text-secondary small">Fresh cucumbers, tomatoes & feta.</p>
-                                <div class="price">$11.00</div>
+                                <h5>Chicken burger.</h5>
+                                <p class="text-secondary small">Double patty burger.</p>
+                                <div class="price">$15.70</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Modal 7 -->
-                    <div class="modal fade" id="modal7" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Greek Salad.jpg" class="modal-img">
-                                    <h4 class="mt-3">Greek Salad</h4>
-                                    <p>Refreshing salad with tomatoes, cucumbers, olives & feta cheese.
-                                        Greek salad, or horiatiki, has rural origins as a simple dish of fresh
-                                        vegetables. The
-                                        modern version, featuring feta cheese, tomatoes, cucumbers, and olives, was
-                                        popularized
-                                        in Athens in the 1960s, allegedly as a way for restaurants to bypass price caps
-                                        on basic
-                                        salads by adding the more expensive feta. The name horiatiki translates to
-                                        "village
-                                        salad" or "peasant salad," reflecting its humble beginnings. Greek salad, or
-                                        horiatiki,
-                                        has rural origins as a simple dish of fresh vegetables. The modern version,
-                                        featuring
-                                        feta cheese, tomatoes, cucumbers, and olives, was popularized in Athens in the
-                                        1960s,
-                                        allegedly as a way for restaurants to bypass price caps on basic salads by
-                                        adding the
-                                        more expensive feta. The name horiatiki translates to "village salad" or
-                                        "peasant
-                                        salad," reflecting its humble beginnings.
-                                    </p>
-                                    <h5 class="text-warning">$11.00</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- ===== CARD 8 ===== -->
-                    <div class="col-md-3">
-                        <div class="food-card" data-bs-toggle="modal" data-bs-target="#modal8">
-                            <img src="images/Shrimp Scampi Pasta.jpg" alt="">
+                    <!-- ===== CARD 4 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="burger">
+                            <img src="images/burger4.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#burger4Modal">
                             <div class="p-3">
-                                <h5>Shrimp Scampi Pasta</h5>
-                                <p class="text-secondary small">Delicious sautéed shrimp.</p>
-                                <div class="price">$18.50</div>
+                                <h5>Bacon cheeseburger.</h5>
+                                <p class="text-secondary small">Crunchy & tasty.</p>
+                                <div class="price">$12.45</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Modal 8 -->
-                    <div class="modal fade" id="modal8" tabindex="-1">
-                        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                            <div class="modal-content bg-dark text-light">
-                                <div class="modal-body">
-                                    <img src="images/Shrimp Scampi Pasta.jpg" class="modal-img">
-                                    <h4 class="mt-3">Shrimp Scampi Pasta</h4>
-                                    <p>Premium shrimp tossed with garlic butter and pasta.
-                                        Shrimp scampi pasta originated as an Italian-American adaptation of the
-                                        traditional
-                                        Italian dish "scampi," which traditionally used small, lobster-like crustaceans
-                                        called
-                                        langoustines. When Italian immigrants came to the United States, they
-                                        substituted the
-                                        less-available langoustines with the more abundant shrimp, while adding
-                                        ingredients like
-                                        garlic, butter, and white wine to create the popular dish we know today, which
-                                        became
-                                        widespread in the 1920s and gained more popularity after World War II. Shrimp
-                                        scampi
-                                        pasta originated as an Italian-American adaptation of the traditional Italian
-                                        dish
-                                        "scampi," which traditionally used small, lobster-like crustaceans called
-                                        langoustines.
-                                        When Italian immigrants came to the United States, they substituted the
-                                        less-available
-                                        langoustines with the more abundant shrimp, while adding ingredients like
-                                        garlic,
-                                        butter, and white wine to create the popular dish we know today, which became
-                                        widespread
-                                        in the 1920s and gained more popularity after World War II.
-                                    </p>
-                                    <h5 class="text-warning">$18.50</h5>
-                                </div>
+
+
+
+
+
+
+                    <!-- BIRYANI -->
+
+                    <!-- ===== CARD 1 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="biryani">
+                            <img src="images/biryani1.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#biryani1Modal">
+                            <div class="p-3">
+                                <h5>Traditional Biryani.</h5>
+                                <p class="text-secondary small">Traditional biryani.</p>
+                                <div class="price">$21.32</div>
                             </div>
                         </div>
                     </div>
 
+
+                    <!-- ===== CARD 2 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="biryani">
+                            <img src="images/biryani2.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#biryani2Modal">
+                            <div class="p-3">
+                                <h5>Hyderabadi Biryani.</h5>
+                                <p class="text-secondary small">Hyderabadi style.</p>
+                                <div class="price">$10.89</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- ===== CARD 3 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="biryani">
+                            <img src="images/biryani3.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#biryani3Modal">
+                            <div class="p-3">
+                                <h5>Chicken Biryani.</h5>
+                                <p class="text-secondary small">Spicy flavorful rice.</p>
+                                <div class="price">$13.56</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- ===== CARD 4 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="biryani">
+                            <img src="images/biryani4.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#biryani4Modal">
+                            <div class="p-3">
+                                <h5>Dum Biryani.</h5>
+                                <p class="text-secondary small">Dum cooked biryani.</p>
+                                <div class="price">$10.99</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- DESSERTS -->
+
+                    <!-- ===== CARD 1 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="desserts">
+                            <img src="images/desserts1.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#desserts1Modal">
+                            <div class="p-3">
+                                <h5>Cakes.</h5>
+                                <p class="text-secondary small">Chocolate cake, carrot cake, cheesecake.</p>
+                                <div class="price">$10.10</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- ===== CARD 2 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="desserts">
+                            <img src="images/desserts2.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#desserts2Modal">
+                            <div class="p-3">
+                                <h5>Pies and tarts.</h5>
+                                <p class="text-secondary small">Apple pie, lemon meringue pie, chocolate tart.</p>
+                                <div class="price">$90.10</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- ===== CARD 3 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="desserts">
+                            <img src="images/desserts3.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#desserts3Modal">
+                            <div class="p-3">
+                                <h5>Cookies.</h5>
+                                <p class="text-secondary small">Chocolate chip, peanut butter, oatmeal.</p>
+                                <div class="price">$23.67</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- ===== CARD 4 ===== -->
+
+                    <div class="col-md-3 food-card">
+                        <div class="food-item" data-category="desserts">
+                            <img src="images/desserts4.jpg" class="food-img" data-bs-toggle="modal"
+                                data-bs-target="#desserts4Modal">
+                            <div class="p-3">
+                                <h5>Brownies.</h5>
+                                <p class="text-secondary small">Fudgy brownies, cream cheese brownies.</p>
+                                <div class="price">$22.16</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-
-
         </section>
+
+
+        <!-- PIZZA 4 MODALS -->
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="pizza1Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/pizza4.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Spicy Pepperoni Pizza</h4>
+
+                        <!-- Description -->
+                        <p>Classic pizza topped with spicy pepperoni and premium cheese.
+                            Spicy pepperoni pizza originated in the United States in the early 1900s when
+                            Italian-American immigrants created pepperoni sausage, a milder, smokier version
+                            of
+                            Italian salamis. It became a popular pizza topping in the United States, with
+                            one of the
+                            first known pepperoni pizzas emerging in a Connecticut pizzeria in the 1950s
+                            before the
+                            trend spread nationwide. The name "pepperoni" comes from the Italian word for
+                            "bell
+                            peppers," but in America, it came to describe the spicy, cured sausage.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-pizza fs-2 text-warning"></i>
+                                <p class="small">Cheesy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Hot & Fresh</p>
+                            </div>
+
+                            <div>
+                               <i class="fa-utility-duo fa-semibold fa-alarm-clock"></i>
+                                <!-- <i class="bi bi-clock fs-2 text-info"></i> -->
+                                <p class="small">12 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning">$14.99</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- model2 -->
+
+        <!-- ===== ROMAN PIZZA MODAL ===== -->
+        <div class="modal fade" id="pizza2Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/pizza3.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Roman Pizza</h4>
+
+                        <!-- Description -->
+                        <p>
+                            Roman Pizza, also known as "Pizza al Taglio," is famous for its thin,
+                            crispy crust and extra cheese topping. It is traditionally baked in
+                            large rectangular trays and sold by slices. The dough is light, airy,
+                            and crunchy, giving every bite a perfect balance of flavor.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-pizza fs-2 text-warning"></i>
+                                <p class="small">Extra Cheese</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-star-fill fs-2 text-warning"></i>
+                                <p class="small">Crispy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">10 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$12.43</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- model3 -->
+
+        <!-- ===== SPICY MILAN-STYLE PIZZA MODAL ===== -->
+        <div class="modal fade" id="pizza3Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/pizza2.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Spicy Milan-style Pizza</h4>
+
+                        <!-- Description -->
+                        <p>
+                            Spicy Milan-style Pizza is inspired by northern Italian flavors.
+                            It features a thin, crispy crust topped with fresh vegetables,
+                            spicy herbs, and a rich tomato base. Loaded with bell peppers,
+                            olives, onions, and mild chili flakes, this pizza delivers a
+                            perfect balance of heat and freshness in every bite.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-pepper-hot fs-2 text-danger"></i>
+                                <p class="small">Spicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-leaf fs-2 text-success"></i>
+                                <p class="small">Veg Loaded</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">14 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$14.76</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- model4 -->
+
+        <!-- ===== CUBAN PIZZA MODAL ===== -->
+        <div class="modal fade" id="pizza4Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/pizza1.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Cuban Pizza</h4>
+
+                        <!-- Description -->
+                        <p>
+                            Cuban Pizza is known for its thick, soft crust and extra cheesy top layer.
+                            Unlike traditional Italian pizzas, it uses a sweet tomato sauce and a rich
+                            mozzarella blend. The dough is light and fluffy, making each bite soft,
+                            creamy, and full of flavor.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-pizza fs-2 text-warning"></i>
+                                <p class="small">Cheesy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Hot & Fresh</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">12 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$10.99</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- BURGER 4 MODALS  -->
+
+        <!-- MODAL1 -->
+
+        <!-- ===== CHEESY BURGER MODAL ===== -->
+        <div class="modal fade" id="burger1Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/burger4.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Cheesy Burger</h4>
+
+                        <!-- Description -->
+                        <p>
+                            The Cheesy Burger features a juicy grilled patty topped with a rich layer
+                            of melted cheese. Served with fresh lettuce, crispy onions, and a soft toasted
+                            bun,
+                            this burger offers a perfect combination of flavor, texture, and deliciousness.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-emoji-smile fs-2 text-warning"></i>
+                                <p class="small">Cheesy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Grilled</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">8 min</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL 2 -->
+
+        <!-- ===== BEEF BURGER MODAL ===== -->
+        <div class="modal fade" id="burger2Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/burger3.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Beef Burger</h4>
+
+                        <!-- Description -->
+                        <p>
+                            The Beef Burger is made with a tender, juicy beef patty
+                            seasoned to perfection.
+                            Layered with fresh tomatoes, crisp lettuce, onions, and a
+                            soft toasted bun, this
+                            burger delivers a rich and flavorful taste in every bite. A
+                            perfect choice for
+                            burger lovers who enjoy classic, hearty flavors.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-megaphone fs-2 text-warning"></i>
+                                <p class="small">Juicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Grilled</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">10 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$19.42</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- MODAL 3 -->
+
+        <!-- ===== CHICKEN BURGER MODAL ===== -->
+        <div class="modal fade" id="burger3Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/burger2.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Chicken Burger</h4>
+
+                        <!-- Description -->
+                        <p>
+                            The Chicken Burger features two crispy chicken patties
+                            stacked with fresh lettuce,
+                            onions, and creamy mayo. The double-layer patties offer
+                            extra crunch and flavor,
+                            making this burger a perfect treat for chicken lovers who
+                            enjoy rich, satisfying bites.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-egg-fried fs-2 text-warning"></i>
+                                <p class="small">Crispy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-stack fs-2 text-danger"></i>
+                                <p class="small">Double Patty</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">9 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$15.70</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- MODAL 4 -->
+
+        <!-- ===== BACON CHEESEBURGER MODAL ===== -->
+        <div class="modal fade" id="burger4Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/burger1.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Bacon Cheeseburger</h4>
+
+                        <!-- Description -->
+                        <p>
+                            The Bacon Cheeseburger combines a juicy grilled patty with
+                            crispy bacon strips
+                            and melted cheese. Its crunchy and smoky flavor makes every
+                            bite rich, flavorful,
+                            and satisfying. Served with a soft toasted bun and fresh
+                            veggies for the perfect crunch.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-badge-ad-fill fs-2 text-warning"></i>
+                                <p class="small">Cheesy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lightning-charge-fill fs-2 text-danger"></i>
+                                <p class="small">Crunchy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">11 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$12.45</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- BIRYANI 4 MODAL -->
+
+        <!-- MODAL 1 -->
+
+        <!-- ===== TRADITIONAL BIRYANI MODAL ===== -->
+        <div class="modal fade" id="biryani1Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/biryani4.jpg" class="modal-img">
+
+                        <!-- heading -->
+                        <h4 class="mt-3">Traditional Biryani</h4>
+
+                        <!-- Description -->
+                        <p>
+                            Traditional Biryani is a rich and aromatic dish made with
+                            long-grain basmati rice,
+                            tender marinated meat, and a blend of authentic Indian
+                            spices. Slow-cooked to
+                            perfection, this biryani offers deep flavors, a royal aroma,
+                            and a truly classic taste.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Spicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-star-fill fs-2 text-warning"></i>
+                                <p class="small">Authentic</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">20 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$21.32</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- MODAL 2 -->
+        <div class="modal fade" id="biryani2Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/biryani3.jpg" class="modal-img">
+
+                        <!-- HEADING -->
+                        <h5>Hyderabadi Biryani.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Hyderabadi style.Hyderabadi Biryani
+                            is a famous Indian delicacy from Hyderabad, made with fragrant
+                            basmati rice, tender marinated meat (chicken or mutton), and a
+                            special blend of aromatic spices. Cooked using the traditional
+                            “dum” method, the layers of meat and rice absorb all the
+                            flavors, creating a rich, spicy, and flavorful dish. Served with
+                            raita, boiled eggs, or salad, it’s a royal meal loved across
+                            India and beyond.</p>
+
+
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Spicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-star-fill fs-2 text-warning"></i>
+                                <p class="small">Authentic</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">20 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$21.32</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <!-- MODAL 3 -->
+        <div class="modal fade" id="biryani3Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/biryani2.jpg" class="modal-img">
+
+                        <!-- HEADING -->
+                        <h5>Chicken Biryani.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Spicy flavorful rice.Chicken Biryani
+                            is a classic Indian dish made with tender, marinated chicken
+                            layered between aromatic basmati rice and cooked slowly with a
+                            blend of spices, saffron, and herbs. The slow-cooking (“dum”)
+                            method ensures that the flavors are deeply infused, making the
+                            chicken juicy and the rice fragrant. Served with raita or salad,
+                            it’s a perfect combination of spice, aroma, and taste.</p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Spicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-star-fill fs-2 text-warning"></i>
+                                <p class="small">Authentic</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">20 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$11.32</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+        <!-- MODAL 4 -->
+        <div class="modal fade" id="biryani4Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/biryani1.jpg" class="modal-img">
+
+                        <!-- HEADING -->
+                        <h5>Dum Biryani.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Dum cooked biryani.Dum Biryani is a
+                            traditional Indian rice dish, where marinated meat or vegetables
+                            are layered with fragrant basmati rice and slow-cooked ("dum")
+                            over a low flame. This cooking method allows the spices,
+                            saffron, and herbs to infuse deeply, resulting in a rich aroma,
+                            tender meat, and perfectly cooked, flavorful rice. Served with
+                            raita or salad, it’s a royal dish loved across India.</p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-fire fs-2 text-danger"></i>
+                                <p class="small">Spicy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-star-fill fs-2 text-warning"></i>
+                                <p class="small">Authentic</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">10 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- price -->
+                        <h5 class="text-warning mt-2">$62.32</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+        <!-- DESERTS 4 MODALS -->
+
+        <!-- MODAL 1 -->
+
+
+        <div class="modal fade" id="desserts1Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/desserts4.jpg" class="modal-img mb-3">
+
+                        <!-- HEADING -->
+                        <h5>Cakes.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Chocolate cake, carrot cake,
+                            cheesecake.Cakes are sweet, baked desserts available in a
+                            variety of flavors like chocolate, carrot, and cheesecake. Soft,
+                            moist, and often layered with cream or frosting, they are
+                            perfect for celebrations or a delightful treat any time. Each
+                            slice offers a balance of sweetness, texture, and flavor that’s
+                            irresistible to dessert lovers.</p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-badge-ad-fill fs-2 text-warning"></i>
+                                <p class="small">Texture</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lightning-charge-fill fs-2 text-danger"></i>
+                                <p class="small">Sweet</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">11 min</p>
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Price -->
+                        <h5 class="text-warning mt-3">$22.16</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- MODAL 2 -->
+
+        <div class="modal fade" id="desserts2Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/desserts3.jpg" class="modal-img mb-3">
+
+
+                        <!-- HEADING -->
+                        <h5>Pies and tarts.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Apple pie, lemon meringue pie,
+                            chocolate tart.Pies and tarts are classic baked desserts
+                            featuring a crisp, buttery crust filled with sweet or tangy
+                            fillings. Popular varieties include apple pie, lemon meringue
+                            pie, and chocolate tart. Each bite delivers a perfect balance of
+                            flaky crust and flavorful filling, making them a delightful
+                            treat for dessert lovers</p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-badge-ad-fill fs-2 text-warning"></i>
+                                <p class="small">Cheesy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lightning-charge-fill fs-2 text-danger"></i>
+                                <p class="small">Crunchy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">10 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Price -->
+                        <h5 class="text-warning mt-3">$22.16</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- MODAL 3 -->
+
+        <div class="modal fade" id="desserts3Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/desserts2.jpg" class="modal-img mb-3">
+
+                        <!-- HEADING -->
+                        <h5>Cookies.</h5>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-secondary small">Chocolate chip, peanut butter,
+                            oatmeal.Cookies are small, baked treats available in a variety
+                            of flavors like chocolate chip, peanut butter, and oatmeal.
+                            Crispy on the edges and soft in the center, they are perfect for
+                            snacking, gifting, or enjoying with a cup of tea or coffee. Each
+                            bite offers a delightful combination of texture and sweetness.
+                        </p>
+
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-badge-ad-fill fs-2 text-warning"></i>
+                                <p class="small">Crispy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lightning-charge-fill fs-2 text-danger"></i>
+                                <p class="small">Crunchy</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">11 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Price -->
+                        <h5 class="text-warning mt-3">$22.16</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- MODAL 4 -->
+
+        <!-- ===== BROWNIES MODAL ===== -->
+        <div class="modal fade" id="desserts4Modal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content bg-dark text-light">
+                    <div class="modal-body text-center">
+
+                        <!-- image -->
+                        <img src="images/desserts1.jpg" class="modal-img mb-3">
+
+                        <!-- heading -->
+                        <h4 class="mt-2">Brownies</h4>
+
+                        <!-- Description -->
+                        <p>
+                            Brownies are rich, chocolatey baked desserts that can be fudgy or cakey in texture.
+                            Popular varieties include fudgy brownies, cream cheese brownies, and walnut brownies.
+                            Each bite delivers a deep chocolate flavor with a soft, melt-in-the-mouth texture,
+                            making them a favorite dessert for chocolate lovers.
+                        </p>
+
+                        <!-- Icons Section -->
+                        <div class="d-flex justify-content-around mt-3">
+
+                            <div>
+                                <i class="bi bi-badge-ad-fill fs-2 text-warning"></i>
+                                <p class="small">Chocolatey</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lightning-charge-fill fs-2 text-danger"></i>
+                                <p class="small">Texture</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clock fs-2 text-info"></i>
+                                <p class="small">11 min</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Price -->
+                        <h5 class="text-warning mt-3">$22.16</h5>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
     </main>
     <!-- footer -->
     <footer class="footer-section">
@@ -533,6 +1306,24 @@
         </div>
     </footer>
     <!-- Footer End -->
+
+
+    <script>
+        function filterMenu(category) {
+            let items = document.querySelectorAll(".food-item");
+
+            items.forEach(item => {
+                let itemCategory = item.getAttribute("data-category");
+
+                if (category === "all" || itemCategory === category) {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = "none";
+                }
+            });
+        }
+    </script>
+
 
 
     <!-- Bootstrap JS -->
