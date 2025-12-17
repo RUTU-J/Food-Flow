@@ -34,16 +34,21 @@
   }
 
   /* RESTAURANT CARD HOVER */
-  .restaurant-card {
-      background: #1a1a1a;
-      object-fit: cover;
-      border: 1px solid orange;
-      border-radius: 16px;
-      padding: 12px;
-      transition: all 0.35s ease;
+ .restaurant-card {
+    background: #1a1a1a;
+    border: 1px solid orange;
+    border-radius: 16px;
+    padding: 12px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.35s ease;
+}
+
       
 
-  }
+  
 
   .restaurant-card:hover {
       
